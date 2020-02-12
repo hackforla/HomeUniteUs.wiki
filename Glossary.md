@@ -3,7 +3,18 @@
 Entries are sorted alphabetically.
 
 ## A
+## B
+Bid-
+## G
+Guest-
+## H
+Host-
 
+Host Home-
+## N
+Next Step Housing Tool Assessment-
+## R
+Respite-
 ## S
 SPA- Service Planning Area: A geographic area designated by the Department of Public Health to develop and provide more relevant public health and clinical services targeted to the specific health needs of the residents in these different areas.
 
