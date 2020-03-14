@@ -24,6 +24,8 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Data Scientist](https://github.com/hackforla/host-home-poc/wiki/Data-Scientist)
 
+[Dev Opps](https://github.com/hackforla/host-home-poc/wiki/DevOps)
+
 [Copywriter](https://github.com/hackforla/host-home-poc/wiki/Copywriter)
 
 [Project Manager](https://github.com/hackforla/host-home-poc/wiki/Project-Manager)
