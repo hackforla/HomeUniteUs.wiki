@@ -8,7 +8,7 @@ On any given night in LA county, an estimated 3,926 youths in LA county ages 18-
 
 Please see the links below for more details about the project, and how to get involved.
 
-## [Joining the Host Homes team](https://github.com/hackforla/host-home-poc/wiki/Joining-the-Team)
+## [Joining the Host Home team](https://github.com/hackforla/host-home-poc/wiki/Joining-the-Team)
 
 ## [Project glossary](https://github.com/hackforla/host-home-poc/wiki/glossary)
 
