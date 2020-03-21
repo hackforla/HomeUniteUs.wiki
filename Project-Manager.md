@@ -1,4 +1,6 @@
 ### Getting started as a PM with HfLA's Host Home project:
+Welcome to the Host Home project! After reading the [onboarding guide](https://github.com/hackforla/host-home-poc/wiki/Joining-the-Team), here's how to get started as a PM:
+
 1. Learn how we set up our Github kanban [boards](https://docs.google.com/presentation/d/1LHtvnHb35Sw7cHzk8RYJG4a1U9RblZepsC3wL7ZEpV0/edit?usp=sharing)
 2. Review the project [demo](http://nonprofitnetworks.com/hosthome)
 3. Communicate with PM and Leadership to discuss project priorities and strategic direction
