@@ -1,4 +1,4 @@
-# Welcome to the host-home glossary!
+# Welcome to the HomeUnite.Us glossary!
 
 Entries are sorted alphabetically.
 
