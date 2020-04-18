@@ -1,6 +1,6 @@
-# Welcome to the host-home-poc wiki!
+# Welcome to the HomeUnite.Us wiki!
 
-### Welcome to Hack for LA's Host Homes project! We're working with our partners at Safe Place for Youth (SPY) to develop a workflow management tool, digitizing key moments within SPY’s Host Homes initiative to make the process scaleable, reduce institutional bias, and effectively capture data.
+### Welcome to Hack for LA's HomeUnite.Us project! We're working with our partners at Safe Place for Youth (SPY) to develop a workflow management tool, digitizing key moments within SPY’s Host Homes initiative to make the process scaleable, reduce institutional bias, and effectively capture data.
 
 SPY’s host homes program is centered around housing young people, 18 - 25 years old. Their approach focuses on low-cost, community-driven intervention by matching a willing host with a guest or group of guests, providing a stable housing environment for youths who are experiencing homelessness and seeking stable housing.
 
@@ -8,12 +8,12 @@ On any given night in LA county, an estimated 3,926 youths in LA county ages 18-
 
 Please see the links below for more details about the project, and how to get involved.
 
-## [Joining the Host Home team](https://github.com/hackforla/host-home-poc/wiki/Joining-the-Team)
+## [Joining the Host Home team](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team)
 
-## [Project glossary](https://github.com/hackforla/host-home-poc/wiki/glossary)
+## [Project glossary](https://github.com/hackforla/HomeUniteUs/wiki/glossary)
 
 ## [Team roster](https://docs.google.com/spreadsheets/d/1Qp0iLv5Bvafip9y8gu9AUy2d5800916ybJ4_YElmyYM)
 
 ## [Team shared drive](https://drive.google.com/drive/u/0/folders/1ahxiD9rIsBtx0yAPlPcPaGw8zGrfHHm9)
 
-   - [Key Stakeholder Process Documents](https://github.com/hackforla/host-home-poc/wiki/Key-Documents)
+   - [Key Stakeholder Process Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
