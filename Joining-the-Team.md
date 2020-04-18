@@ -1,12 +1,12 @@
 ### Introduction
 
-Welcome to the Hack for LA Host Homes team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
 
 ***
 
 ### Let's go!
 1. Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started).  
-2. Join the [#host-home](https://hackforla.slack.com/archives/CRWUG7X0C) slack channel and introduce yourself. 
+2. Join the [#home-unite-us](https://hackforla.slack.com/archives/CRWUG7X0C) slack channel and introduce yourself. 
 3. Attend one of our monthly volunteer onboarding nights.
 4. Slack your team lead to let them know your email address.
 5. Accept the Google drive invitation.
@@ -18,19 +18,19 @@ Welcome to the Hack for LA Host Homes team! This guide will help get you up to s
 
 Click the link that applies to you to find a sequence of immediate action steps:
 
-[Web Developer](https://github.com/hackforla/host-home-poc/wiki/Web-Developer)
+[Web Developer](https://github.com/hackforla/HomeUniteUs/wiki/Web-Developer)
 
-[UI/UX Designer](https://github.com/hackforla/host-home-poc/wiki/UI-UX-Designer)
+[UI/UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
 
-[Data Scientist](https://github.com/hackforla/host-home-poc/wiki/Data-Scientist)
+[Data Scientist](https://github.com/hackforla/HomeUniteUs/wiki/Data-Scientist)
 
-[Dev Opps](https://github.com/hackforla/host-home-poc/wiki/DevOps)
+[Dev Opps](https://github.com/hackforla/HomeUniteUs/wiki/DevOps)
 
-[Copywriter](https://github.com/hackforla/host-home-poc/wiki/Copywriter)
+[Copywriter](https://github.com/hackforla/HomeUniteUs/wiki/Copywriter)
 
-[Project Manager](https://github.com/hackforla/host-home-poc/wiki/Project-Manager)
+[Project Manager](https://github.com/hackforla/HomeUniteUs/wiki/Project-Manager)
 
-[Other Volunteer](https://github.com/hackforla/host-home-poc/wiki/Other-Volunteer)
+[Other Volunteer](https://github.com/hackforla/HomeUniteUs/wiki/Other-Volunteer)
 
 ***
 
