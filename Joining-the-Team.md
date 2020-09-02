@@ -12,6 +12,7 @@ Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to
 5. Accept the Google drive invitation.
 6. Add yourself to the Team Roster. 
 7. Let the PM know that you have added your info.
+8. Review the [Figma Basics](https://www.figma.com/file/EjnrqEQ5wfNkdMQ7mVfgaL/Figma-Basics)
 
 ***
 ### Who are you?
