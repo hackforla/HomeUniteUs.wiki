@@ -4,17 +4,17 @@ Entries are sorted alphabetically.
 
 ## A
 ## B
-Bid-
+Bid- Action where Guest indicates they would like to stay at a specific Host's Home.
 ## G
-Guest-
+Guest- The member who will be staying at the Home.
 ## H
-Host-
+Host- The member who is providing the Home.
 
-Host Home-
+Host Home- The home the Host is providing.
 ## N
-Next Step Housing Tool Assessment-
+Next Step Housing Tool Assessment-  
 ## R
-Respite-
+Respite- A short term stay for the Guest.
 ## S
 SPA- Service Planning Area: A geographic area designated by the Department of Public Health to develop and provide more relevant public health and clinical services targeted to the specific health needs of the residents in these different areas.
 
