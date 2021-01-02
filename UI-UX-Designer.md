@@ -1,4 +1,4 @@
-Welcome to the team! After completing the other [onboarding steps](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team), here's how to get started as a copywriter with Hack for LA's HomeUniteUs project:
+Welcome to the team! After completing the other [onboarding steps](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team), here's how to get started as a UI/UX Designer with Hack for LA's HomeUniteUs project:
 
 1. Review existing copy on the Host Home [demo page](https://lacommunity.site/hosthome), our frozen POC.
 2. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
