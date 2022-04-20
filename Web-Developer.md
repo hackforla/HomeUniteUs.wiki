@@ -1,5 +1,41 @@
 Welcome to the team! After completing the other [onboarding steps](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team), here's how to get started as a Web Developer with Hack for LA's HomeUniteUs project:
 
-1. Review existing copy on the Host Home [demo page](https://lacommunity.site/hosthome), our frozen POC.
-2. Review Hack for LA [document templates](https://drive.google.com/drive/u/0/folders/1WchXF8whHAySPWy6p-gIJA_77mCoOS2K?ths=true).
-3. Communicate with PM your interest in being assigned a task.
+## Quick setup with Docker
+
+#### Instructions
+
+* Pull the repository:
+`git clone https://github.com/hackforla/HomeUniteUs.git`
+
+* Navigate to the root of the project
+`cd HomeUniteUs`
+
+* Run Docker Compose to start the application components:
+`docker-compose up`
+
+## Front-end workstation setup:
+
+#### System Requirements
+
+* NodeJS with NPM
+
+#### Instructions
+
+* Pull the repository:
+`git clone https://github.com/hackforla/HomeUniteUs.git`
+
+* Navigate to the root of the React application
+`cd HomeUniteUs/app`
+
+* Install the dependencies
+`npm install`
+
+* Create a `.env` file cloned from the `.env.example` and populate the secret values. These will be provided by the HUU technical lead or system administrator
+
+* Start the application:
+`npm run start`
+
+
+## Back-end workstation setup:
+
+
