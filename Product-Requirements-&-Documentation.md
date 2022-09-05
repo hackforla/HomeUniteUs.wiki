@@ -2,8 +2,7 @@ Below is a list of documents containing this products requirements documents (PR
 
 _If you create a new requirements document, please be sure to add it to this list!_
 
-<a><button name="button" style = "color: green" onclick="https://docs.google.com/document/d/1g_orDIFkiNOZMkk79GVdn15xAsmEsN3oHqtGum1Id5s/copy?&copyCollaborators=false&copyComments=false&title=MY_NEW_FILE_NAME&copyDestination=10rqnDnCggiBPCo9dBaP_7sCdLtAEm7mK">Create New PRD</button></a>
-
+[Create New PRD](https://docs.google.com/document/d/1g_orDIFkiNOZMkk79GVdn15xAsmEsN3oHqtGum1Id5s/copy?&copyCollaborators=false&copyComments=false&title=MY_NEW_FILE_NAME&copyDestination=10rqnDnCggiBPCo9dBaP_7sCdLtAEm7mK)
 
 ##Master Documents
 - [Master PRD](https://docs.google.com/document/d/1sU7F-86Cywzaj4hBEx2Li76axOMaeqk4MIABXojmGF8/edit?usp=sharing)
