@@ -1,6 +1,18 @@
 ### Introduction
 
-Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to speed on what you need to know to get started as a project team member.  
+Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to speed on what you need to know to get started as a project team member.
+
+***    
+
+### Open Roles
+
+Review the current open roles by team:
+
+[UI/UX Design](https://github.com/hackforla/UI-UX/projects/3#card-86603180) 
+   
+[Engineering](https://github.com/hackforla/engineering/projects/2)  
+  
+[Product Management](https://github.com/hackforla/product-management/projects/8)  
 
 ***
 
