@@ -1,6 +1,10 @@
 # Welcome to the HomeUnite.Us wiki!
 
-### Welcome to Hack for LA's HomeUnite.Us project! We're working with our partners at Safe Place for Youth (SPY) to develop a workflow management tool, digitizing key moments within SPY’s Host Homes initiative to make the process scaleable, reduce institutional bias, and effectively capture data.
+### Welcome to Hack for LA's HomeUnite.Us project! 
+
+#### Our vision is to empower organizations to scale host home programs for homeless youth.
+
+We're working with our partners at Safe Place for Youth (SPY) to develop a workflow management tool, digitizing key moments within SPY’s Host Homes initiative to make the process scaleable, reduce institutional bias, and effectively capture data.
 
 SPY’s host homes program is centered around housing young people, 18 - 25 years old. Their approach focuses on low-cost, community-driven intervention by matching a willing host with a guest or group of guests, providing a stable housing environment for youths who are experiencing homelessness and seeking stable housing.
 
@@ -8,16 +12,17 @@ On any given night in LA county, an estimated 3,926 youths in LA county ages 18-
 
 Please see the links below for more details about the project, and how to get involved.
 
-## [Joining the HomeUnite.Us](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team)
+## [Joining HomeUnite.Us](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team)
 
-## [Project glossary](https://github.com/hackforla/HomeUniteUs/wiki/glossary)
+## [Vision and Roadmap](https://github.com/hackforla/HomeUniteUs/wiki/Vision-and-Roadmap)
 
-## [Team roster](https://docs.google.com/spreadsheets/d/1Qp0iLv5Bvafip9y8gu9AUy2d5800916ybJ4_YElmyYM)
+## [Home Unite Us Google Drive](https://drive.google.com/drive/folders/0AOCRQk8utMIyUk9PVA)
 
-## [Team shared drive](https://drive.google.com/drive/folders/0AOCRQk8utMIyUk9PVA)
-
-   - [Key Stakeholder Process Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
+## [Team Roster](https://docs.google.com/spreadsheets/d/1Qp0iLv5Bvafip9y8gu9AUy2d5800916ybJ4_YElmyYM)
+   
 ## Stakeholders
 Point Source Youth [PSY] (National Stakeholder)
 
 Safe Place for Youth [SPY] (Local Stakeholder)
+
+- [Key Stakeholder Process Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
