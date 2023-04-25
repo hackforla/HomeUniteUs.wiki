@@ -29,8 +29,6 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI/UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
 
-[Data Scientist](https://github.com/hackforla/HomeUniteUs/wiki/Data-Scientist)
-
 [Dev Opps](https://github.com/hackforla/HomeUniteUs/wiki/DevOps)
 
 [Copywriter](https://github.com/hackforla/HomeUniteUs/wiki/Copywriter)
