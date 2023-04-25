@@ -35,8 +35,6 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Copywriter](https://github.com/hackforla/HomeUniteUs/wiki/Copywriter)
 
-[Project Manager](https://github.com/hackforla/HomeUniteUs/wiki/Project-Manager)
-
 [Other Volunteer](https://github.com/hackforla/HomeUniteUs/wiki/Other-Volunteer)
 
 ***
