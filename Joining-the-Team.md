@@ -29,17 +29,12 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [UI/UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
 
-[Dev Opps](https://github.com/hackforla/HomeUniteUs/wiki/DevOps)
-
-[Copywriter](https://github.com/hackforla/HomeUniteUs/wiki/Copywriter)
-
-[Other Volunteer](https://github.com/hackforla/HomeUniteUs/wiki/Other-Volunteer)
 
 ***
 
 ### Accessibility standards
 
-Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility. 
+Title III of the Americans with Disabilities Act (ADA) requires that all websites be accessible to people with disabilities. The World Wide Web (W3C) Consortium's Web Content Accessibility Guidelines (WCAG) 2.0 Level AA function as the current legal standard for website accessibility. The Home Unite Us team follows the WCAG 2.1 Level AA accessibility standard where possible.
 
 Get acquainted with accessibility: https://www.ada.gov/pcatoolkit/chap5toolkit.htm  
 ***
