@@ -19,6 +19,7 @@ Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to
    - Join #[home-unite-us-design](https://hackforla.slack.com/archives/C013XHCE99Q) , [home-unite-us-dev](https://hackforla.slack.com/archives/C014MBV6788), and [home-unite-us-pm](https://hackforla.slack.com/archives/C03QPG1B1K2)
 5. Accept the Google Drive and Calendar invitations
 6. Review the Home Unite Us [wiki](https://github.com/hackforla/HomeUniteUs/wiki) for context on the project, vision, and roadmap. 
+7. Complete the [Home Unite Us feedback form](https://forms.gle/t6cJ8g54b3sSKoYPA) to provide feedback on the onboarding process.
 
 ***
 ### Who are you?
