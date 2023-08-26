@@ -16,7 +16,9 @@ Introduce secure API endpoint authentication, so that only registered users can 
 
 ## Research Questions
 
-### What is a Json Web Token (JWT)?
+### Json Web Tokens (JWTs)
+
+#### What is a Json Web Token?
 
 JWTs provide a URL safe way for transmitting claims between two clients. JWTs are encoded (not encrypted!) and digitally signed JSON messages that have three components:
 
@@ -42,7 +44,7 @@ A JWT looks like this:
 
 No public key is needed to decode the header or payload, so JWTs are not used to transmit sensitive data. They are, however, used to transmit ephemeral (time-sensitive) credentials if used in conjunction with HTTPS connections. The idea is that encrypted HTTPS communications are very hard to intercept and decrypt/hack on short time-scales, so unique credentials with a short timespans are considered to be safe to transmit with this setup.
 
-### How are JWTs used in API Auth?
+#### How are JWTs used in API Auth?
 
 The JWT serves as a temporary, typically timestamped credential. The server can verify that it issued the JWT by using its private or public key. The standard JWT workflow looks like this. Once the token is expired the user will need to sign back in by providing their username & password.
 
@@ -65,6 +67,38 @@ JWTs are typically used by REST APIs to allow stateless access to authenticated 
 
 The client never reads or modifies the JWT. They only store it and send it back to the server with each request.
 
+#### How does connexion use JWTs for authentication?
+
+To enable JWT authentication, add a security schema to the OpenAPI spec and register a `x-bearerInfoFunc` function.
+
+The `connexion` library enforces JWT authentication for the specified endpoints by invoking the `x-bearerInfoFunc` function before invoking the endpoint. The HTTP request will exit early with an `401` authentication error if the `x-bearerInfoFunc` raises an unhandled exception or if it returns `None`
+
+```python
+# jose is a 3rd party library with 
+# cryptography implementations
+from jose import JWTError, jwt
+
+def example_x-bearerInfoFunc(token: str) -> dict:
+  '''
+  JWT authentication methods accept the JWT token str
+  and expects a dictionary containing the JWT payload
+  as a dictionary. This JWT payload will be sent to
+  the endpoint handler as a `token_info` positional
+  parameter
+
+  Return None if the authentication failed.
+  '''
+  try:
+    token_body = jwt.decode(token, JWT_SECRET, algorithms=[JWT_ALGORITHM])
+  except:
+    # option 1 Raise an exception
+    # If you do this, then you need to register a custom
+    # handler for that exception type with connexion, to 
+    # return a 401. Otherwise a 5xx will be returned
+    # option 2, just pass None. connexion will return 401 err
+    return None
+```
+
 #### Compare Asymmetric vs Symmetric JWT approaches
 
 If a single service is both issuing a token and verifying it then a symmetric algorithm is easier to setup and manage. The service only requires a single private key, and no public key distribution is required.
@@ -73,6 +107,38 @@ If multiple services need to verify, or if you require 3rd party services to use
 
 ### How does AWS Cognito work?
 
+Here is an example response from a successful AWS Cognito sign in.
+
+```json
+{
+  "token": 
+  "eyJraWQiOiJLclpCb0JIQlZPYXJtSmJ1aWN0VnRQdVI5dkZSMCtUYkplOWV2U2hjeUVRPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJkMzQzZGE2Ni05NjQ2LTRjYWUtYjJlMC1mMDBhNjM2YTAwODciLCJpc3MiOiJodHRwczpcL1wvY29nbml0by1pZHAudXMtZWFzdC0xLmFtYXpvbmF3cy5jb21cL3VzLWVhc3QtMV90WTEyT1E4OXkiLCJjbGllbnRfaWQiOiI1cXJscDVpaGV1N3BsMGJnMTZmbjRkdGRsayIsIm9yaWdpbl9qdGkiOiJmMzc5MzljNy04OWUzLTQzOGMtODAwOC0xMzBiODVmMGExMzkiLCJldmVudF9pZCI6IjQyNzA4NTExLTg3MzctNDNlNi04OTMwLTY4ZmUyZTljNTkxMSIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoiYXdzLmNvZ25pdG8uc2lnbmluLnVzZXIuYWRtaW4iLCJhdXRoX3RpbWUiOjE2OTMwMzQyMDUsImV4cCI6MTY5MzAzNjAwNCwiaWF0IjoxNjkzMDM0MjA1LCJqdGkiOiI1ZDA2MDBlNC04Mzg0LTQyNDYtOWYyZS0wNTcxNmNkOWQxNmYiLCJ1c2VybmFtZSI6ImQzNDNkYTY2LTk2NDYtNGNhZS1iMmUwLWYwMGE2MzZhMDA4NyJ9.LkvIZEDflgE7jIjWE7AWHJ6Oc_5IMLZE03KK6mHvNzmvWthX9X_hUDEnF3SsTWd7ySUPktj9n7XkE3OxN2XpyrD9cmQSVI7S3tTt-dMCDh8yKTeUxhqGqR5eOCCyZelloSv64MUMtJ9-raiWECq8rz77jHOaX18oWI4RIvUOQHer5_-OvT715SsA1wEXGm3zzUPa5tcK8OWZP7pay4u_Qf77yH7s1ThsttXwrUQ0E84Qc4xKAgkL5GUnuOffkTj3vph1gEMb1Tkw12ruYZl5WK2fFMirrqTGacfr9cTLaYFi9TGSlM_lYwjNndb61pUz-rGikaNinGfPRo6zDEgXwA",
+  "user": {
+    "email": "9mm4err7@duck.com"
+  }
+}
+```
+
+The call to `botoClient.get_user` returns this. I wonder how much overlap this has with the decoded JWT. If the overlap is high enough we can avoid an API call here.
+
+```python
+{
+  'Username': 'd343da66-9646-4cae-b2e0-f00a636a0087', 
+  'UserAttributes': [
+    {'Name': 'sub', 'Value': 'd343da66-9646-4cae-b2e0-f00a636a0087'},
+    {'Name': 'email_verified', 'Value': 'true'},
+    {'Name': 'email', 'Value': '9mm4err7@duck.com'}
+  ], 
+  'ResponseMetadata': 
+    {
+      'RequestId': '174771f8-9b16-4784-a4c8-35ebb6bcd566', 
+      'HTTPStatusCode': 200, 
+      'HTTPHeaders': {...}, 
+      'RetryAttempts': 0
+    }
+}
+```
+
 #### What information does an AWS signin/signup request return?
 
 ### How does our current authentication system work?
@@ -80,6 +146,35 @@ If multiple services need to verify, or if you require 3rd party services to use
 The authentication strategies are slightly different between the frontend and backend.
 
 #### Backend API
+
+The backend OpenAPI spec has a single JWT security scheme, applied to four endpoints.
+
+```yaml
+  securitySchemes:
+    jwt:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      x-bearerInfoFunc: openapi_server.controllers.security_controller.requires_auth
+  /auth/user: # An example secured endpoint
+    get:
+      description: Gets current user
+      operationId: user
+      responses:
+        "200":
+          content:
+            application/json:
+              schema:
+                $ref: "../../openapi.yaml#/components/schemas/ApiResponse"
+          description: successful operation
+      tags:
+        - auth
+      x-openapi-router-controller: openapi_server.controllers.auth_controller
+      security:
+        - jwt: ["secret"]
+```
+
+This is our current authentication method. It performs authentication by 
 
 Most of the API endpoints are unauthenticated. This is not currently a problem since the unauthenticated endpoints don't contain sensitive data, yet. If you navigate to <http://dev.homeunite.us/api/ui> you can interact with most endpoints w/o authentication.
 
