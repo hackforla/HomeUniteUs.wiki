@@ -16,6 +16,8 @@ Introduce secure API endpoint authentication, so that only registered users can 
 
 ## Research Questions
 
+### What is the difference between Authorization and Authentication?
+
 ### Json Web Tokens (JWTs)
 
 #### What is a Json Web Token?
