@@ -264,24 +264,188 @@ Describe how the frontend app prevents you from navigating to authenticated urls
 
 ### Describe the existing backend authentication endpoints
 
-* `security_controller.requires_auth`
-* `admin_controller.initial_sign_in_reset_password`
-* `auth_controller.signUpHost`
-* `auth_controller.signUpCoordinator`
-* `auth_controller.signin`
-* `auth_controller.resend_confirmation_code`
-* `auth_controller.confirm`
-* `auth_controller.signout`
-* `auth_controller.token`
-* `auth_controller.current_session`
-* `auth_controller.refresh`
-* `auth_controller.forgot_password`
+#### Connexion JWT Authentication Method
+
+`security_controller.requires_auth`
+
+This method is explained above. The HTTP request will exit early with an `401` authentication error if this method raises an unhandled exception or if it returns `None`.
+
+#### Sign-in Methods
+
+`auth_controller.signin`
+
+Post request at `/auth/signin/`
+
+Use a username and password provided within the JSON body to request a JWT from AWS Cognito. Redirect the user to create a new password if AWS Cognito requires it. Return some basic user data (current just the user email) and the JWT if the authentication succeeds.
+
+`auth_controller.token`
+
+POST `/auth/token`
+
+This endpoint is used during OAuth to exchange authorization codes for a JWT. "Authorization codes" are returned by successful AWS OAuth authentication requests, and are meant to be used with the amazon cognito `/oauth2/token` endpoint to retrieve the final JWT.
+
+Current the frontend app is calling the `auth/token` endpoint directly, with the authorization code returned by AWS cognito.
+
+`auth_controller.google`
+
+Get request at `/auth/google/`
+
+The OpenAPI spec does not specify this, but the `google` endpoint expects a `redirect_uri` query parameter.
+
+The `google` indirectly signs in users using the [AWS Cognito OAuth 2.0 endpoint](https://docs.aws.amazon.com/cognito/latest/developerguide/authorization-endpoint.html). The [redirect](https://flask.palletsprojects.com/en/2.2.x/api/#flask.Flask.redirect) method actually returns a `302` status code HTTP response that instructs the client browser to do the redirect.
+
+```py
+def google():
+    client_id = current_app.config['COGNITO_CLIENT_ID']
+    root_url = current_app.root_url
+    redirect_uri = request.args['redirect_uri']
+    print(f"{cognito_client_url}/oauth2/authorize?client_id={client_id}&response_type=code&scope=email+openid+profile+phone+aws.cognito.signin.user.admin&redirect_uri={root_url}{redirect_uri}&identity_provider=Google")
+
+    return redirect(f"{cognito_client_url}/oauth2/authorize?client_id={client_id}&response_type=code&scope=email+openid+profile+phone+aws.cognito.signin.user.admin&redirect_uri={root_url}{redirect_uri}&identity_provider=Google")
+```
+
+Note: We specify `auth/signin` as the Oauth redirect_uri, but the `auth/signin` endpoint is never invoked during this process. The frontend app receives a response in the form `http://localhost:4040/signin?code=3afbdddc-590b-47a5-9f7a-524fbdd1b326`, but the frontend app simply extracts the `code` query parameter value and ignores the `signin` redirect URI.
+
+```mermaid
+sequenceDiagram
+    actor client
+    participant API1 as /auth/google()
+    participant API2 as /auth/token()
+    participant AWS1 as amazoncognito.com/oauth2/authorize
+    client->>API1 : ?redirect_uri="/signin"
+    API1->>client : 302: redirect to AWS
+    client->>AWS1 : ?client_id=xx&redirect_uri=homeunite.us/signin&...
+    AWS1->>client : 302: redirect to /signin/?code=AUTH_CODE
+    client->>API2 : POST {code=AUTH_CODE}
+    API2->>client : JWT
+```
+
+#### Sign up methods
+
+Both of these methods do the same thing, despite having different names.
+
+`auth_controller.signUpHost`
+`auth_controller.signUpCoordinator`
+
+The signup methods add the user email to the local database, and use the AWS congito [sign_up](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_SignUp.html) endpoint.
+
+```py
+def signUpHost():  # noqa: E501
+    """Signup a new Host
+    """
+    if connexion.request.is_json:
+        body = connexion.request.get_json()
+
+    secret_hash = current_app.calc_secret_hash(body['email'])
+
+    # Signup user
+    with DataAccessLayer.session() as session:
+        user = User(email=body['email'])
+        session.add(user)
+        try:
+            session.commit()
+        except IntegrityError:
+            session.rollback()
+            raise AuthError({
+                "message": "A user with this email already exists."
+            }, 422)
+
+    try:
+        response = current_app.boto_client.sign_up(
+          ClientId=current_app.config['COGNITO_CLIENT_ID'],
+          SecretHash=secret_hash,
+          Username=body['email'],
+          Password=body['password'],
+          ClientMetadata={
+              'url': current_app.root_url
+          }
+        )
+
+        return response
+
+    except botocore.exceptions.ClientError as error:
+        match error.response['Error']['Code']:
+            case 'UsernameExistsException': 
+                msg = "A user with this email already exists."
+                raise AuthError({  "message": msg }, 400)
+            case 'NotAuthorizedException':
+                msg = "User is already confirmed."
+                raise AuthError({  "message": msg }, 400)
+            case 'InvalidPasswordException':
+                msg = "Password did not conform with policy"
+                raise AuthError({  "message": msg }, 400)
+            case 'TooManyRequestsException':
+                msg = "Too many requests made. Please wait before trying again."
+                raise AuthError({  "message": msg }, 400)
+            case _:
+                msg = "An unexpected error occurred."
+                raise AuthError({  "message": msg }, 400)
+    except botocore.excepts.ParameterValidationError as error:
+        msg = f"The parameters you provided are incorrect: {error}"
+        raise AuthError({"message": msg}, 500)
+    
+
+def signUpCoordinator():  # noqa: E501
+    """Signup a new Coordinator
+    """
+    # Exact duplicate of signUpHost()
+```
+
+#### Unnecessary Endpoints
+
+`auth_controller.private`
+
+This appears to be a test endpoint that just returns a canned response. The frontend does define a query for it, but it is never used.
+
+#### Unauthenticated Account Management Endpoints
+
 * `auth_controller.confirm_forgot_password`
-* `auth_controller.user`
-* `auth_controller.private`
-* `auth_controller.google`
+  * uses [AWS ConfirmForgotPassword](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_ConfirmForgotPassword.html)
+* `auth_controller.forgot_password`
+  * uses [AWS ForgotPassword](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_ForgotPassword.html)
+* `auth_controller.resend_confirmation_code`
+  * uses [AWS ResendConfirmationCode](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_ResendConfirmationCode.html)
 * `auth_controller.confirm_signup`
-* `auth_controller.invite`
+  * uses [AWS ConfirmSignUp](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_ConfirmSignUp.html)
+
+These endpoints do not require authentication.
+
+#### Signout user
+
+Signout user and invalidate the JWT w/AWS.
+
+Uses [AWS GlobalSignOut](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_GlobalSignOut.html) endpoint.
+
+#### Guest Invite Endpoints
+
+`auth_controller.invite`
+`admin_controller.initial_sign_in_reset_password`
+
+These is used by the frontend app 'invite guest' feature. I tried using the feature with a local build but got the following error:
+
+```json
+{'Error': 
+{'Message': 
+  "CustomMessage failed with error Cannot read properties of undefined (reading 'url').", 'Code': 'UserLambdaValidationException'
+}, 
+'ResponseMetadata': 
+  {
+    'RequestId': '415a3ff4-620a-4c4a-8fe8-cf988574e829', 
+    'HTTPStatusCode': 400, 'HTTPHeaders': {...}, 'RetryAttempts': 0
+  }, 
+'message': "CustomMessage failed with error Cannot read properties of undefined (reading 'url')."}
+```
+
+#### Session Management
+
+`auth_controller.current_session`
+`auth_controller.refresh`
+
+Both of these methods call the [AWS InitiateAuth](https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_InitiateAuth.html) endpoint, using the `REFRESH_TOKEN` authentication flow.
+
+The refresh token is provided by AWS during sign-in. Our API application stores the refresh token within the flask `session` during the `signin` and `token` methods.
+
+The frontend app will use the refresh endpoint if it encounters an authentication error, in an attempt to gracefully recover the session.
 
 ### Is it worth adding the complexity of JWT validation, instead of simply checking if AWS Cognito API calls fail?
 
@@ -364,7 +528,54 @@ Cons:
 
 ### Can you apply auth to all endpoints, and opt-out the few that don't require authentication?
 
-### How does Google OAuth work?
+Yes. You can specify the global security globally by setting the `security` field at the root level. Endpoints that don't require authentication can 'opt-out' by setting an empty security field.
+
+```yaml
+# OpenApi.yaml
+components:
+  securitySchemes:
+    jwt:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      x-bearerInfoFunc: openapi_server.controllers.security_controller.requires_auth
+security:
+  - jwt: [] # By default endpoints will require authentication
+# example opt-out endpoint
+  /public-endpoint:
+    get:
+      security: []  # This endpoint doesn't require authentication
+```
+
+### How does OAuth work?
+
+We rely on AWS cognito to use OAuth2. More detail can be found on the [AWS cognito authorization endpoint](https://docs.aws.amazon.com/cognito/latest/developerguide/authorization-endpoint.html).
+
+What matters for us is the OAuth endpoint returns a authorization code if the authorization was successful. This authorization code can be exchanged for a user JWT using the [AWS token endpoint](https://docs.aws.amazon.com/cognito/latest/developerguide/token-endpoint.html).
+
+This means that we can utilize JWT authentication everywhere - regardless of the original source of the token (user/pass or OAuth).
+
+### Can moto mock all of the AWS Cognito endpoints we rely on?
+
+We rely on these AWS congito endpoints:
+| Supported by Moto | boto client method | AWS Cognito endpoint|
+|---|---|---|
+| ? | `oauth/authorize`|
+| ? | `oauth/token`|
+| y | `initiate_auth` | `InitiateAuth`|
+| y | `admin_get_user` | `AdminCreateUser`|
+| y | `global_sign_out` | `GlobalSignOut`|
+| y | `confirm_sign_up` | `ConfirmSignUp`|
+| n | `resend_confirmation_code` | `ResendConfirmationCode`|
+| y | `forgot_password` | `ForgotPassword`|
+| y | `confirm_forgot_password` | `ConfirmForgotPassword`|
+| y | `sign_up` | `SignUp`|
+| y | `get_user` | `GetUser`|
+| y | `respond_to_auth_challenge` | `RespondToAuthChallenge`|
+| n | `delete_user` | `DeleteUser`|
+
+
+### How do you use moto to mock cognito?
 
 ## General Solution Plan
 
@@ -432,3 +643,7 @@ We should be able to rotate our private key at any time, but key rotation should
 [{"alg":"RS256","e":"AQAB","kid":"JX1Ctjmlej6wQG+5yECO9hqw+RkyyJcP8c0/SRejmtw=","kty":"RSA","n":"64mcqYxVhAHyt06Z3lI-oQGxaP0fuNvtdCoiW9MvUSHqaVpVU0lilU5juHjWiSpmIWBmB_vWCiTJXnEUGpdPSc52AVqUiOTKyomcyBP6ay1Ec6O6BVOEzQnxrDu2ohLW0--dBwHsr9GeZPqxfOqK9jWiQJEi0-CsjmSzWUTJIMSdm5MXlQ-TipDuIWbhPd7tZoP_0XJOtCvAsLXnUYS8O-Cgo3aS6PtyfWeZAUYl_tBACgwLwNTWWLiaqDp1DQJfAl_1bnHaHNbyhRy-cXUhhjBbmwM7DAFWx8UytCekV4mf486BDPUsWIWSDzDh2X2OZkuleGwJz0S0YLGk7Hqtjw","use":"sig"} //, other keys...
 ]}
 ```
+
+### Show how to mock the boto delete_user method
+
+`moto` does not currently support this method, so we need to implement the mocking ourselves.
