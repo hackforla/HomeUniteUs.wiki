@@ -7,6 +7,8 @@ Our Project Board is a Kanban style board, which organized cards into columns.
 ## Columns
 The columns are broadly used as Statuses for the cards/issues within them
 
+### Typical column flow for issues
+
 ### Start Here
 This column (was) used for helpful tips/links for anyone who might be using the board. Those tips will be moved to the Wiki.
 
@@ -22,10 +24,10 @@ This column is for Issues that are left open to be used on an ongoing basis. For
 ### Ice Box
 This column is for Issues identified that are going to get addressed, but are not being started yet because of dependencies.
 
-Any issue in this column should have a link to 
-
+All issues in the Ice Box should have a dependency issue that is a blocker so that it is clear when the issue will come out of the Ice Box.
 
 ### New Issue Approval
+This column is for all issues that are newly created or coming out of the icebox that need to be reviewed by Product to make sure they are complete and prioritized.
 
 ### Prioritized Backlog
 
