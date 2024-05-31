@@ -105,14 +105,13 @@ Some labels are part of a category. Instructions for how and when to use labels 
 
 ### Difficulty and Time
 #### Complexity
-When: 
-Complexity labels should primarily be used for Engineering/Development issues. 
 
-Why:
-The purpose of this label is to categorize issues by complexity so that developers can progress through the levels over time.
+-- | --
+When | Complexity labels should primarily be used for Engineering/Development issues. 
 
-How:
-See this [issue](https://github.com/hackforla/website/issues/4944) for a description of the progression of issue complexity for developers.
+Why | The purpose of this label is to categorize issues by complexity so that developers can progress through the levels over time.
+
+How | See this [issue](https://github.com/hackforla/website/issues/4944) for a description of the progression of issue complexity for developers.
 
 #### Points
 When: 
