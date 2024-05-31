@@ -105,7 +105,7 @@ Some labels are part of a category. Instructions for how and when to use labels 
 
 ### Difficulty and Time
 #### Complexity
-
+Ask Yourself | Answer
 -- | --
 When | Complexity labels should primarily be used for Engineering/Development issues. 
 
