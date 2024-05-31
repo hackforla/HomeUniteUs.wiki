@@ -108,20 +108,15 @@ Some labels are part of a category. Instructions for how and when to use labels 
 Ask Yourself | Answer
 -- | --
 When | Complexity labels should primarily be used for Engineering/Development issues. 
-
 Why | The purpose of this label is to categorize issues by complexity so that developers can progress through the levels over time.
-
 How | See this [issue](https://github.com/hackforla/website/issues/4944) for a description of the progression of issue complexity for developers.
 
 #### Points
-When: 
-Points labels should be used for all issues.
-
-Why:
-Points labels are used to estimate the amount of time an issue will take.
-
-How:
-Each Points issue has a description with the range of hours that the points represent. Select the most appropriate Points amount based on your estimate of hours.
+Ask Yourself | Answer
+-- | --
+When | Points labels should be used for all issues.
+Why | Points labels are used to estimate the amount of time an issue will take.
+How | Each Points issue has a description with the range of hours that the points represent. Select the most appropriate Points amount based on your estimate of hours.
 
 List of Variations:
 Label | Description
@@ -135,13 +130,11 @@ points: 13+ | Must be broken down into smaller issues
 
 ### Features and Sections
 #### Feature
-When:
-
-Why:
-The Feature labels are meant to relate issues to functionality for the HUU application. 
-
-How:
-The labels are based on the [Master User Stories](https://docs.google.com/document/d/1633cnk9ZnuUbbYv8psokNkSUiAXHpbvxi4tbLGPLnQY/edit?usp=sharing) document
+Ask Yourself | Answer
+-- | --
+When | 
+Why | The Feature labels are meant to relate issues to functionality for the HUU application. 
+How | The labels are based on the [Master User Stories](https://docs.google.com/document/d/1633cnk9ZnuUbbYv8psokNkSUiAXHpbvxi4tbLGPLnQY/edit?usp=sharing) document
 
 List of Variations:
 Label | Description
@@ -188,12 +181,11 @@ p-Feature: Profile Guest |  
 p-Feature: Profile Host |  
 
 #### i-Interface
-When:
-
-Why:
-The i-Interface label is for items related to the interface and experience of the HUU application.
-
-How:
+Ask Yourself | Answer
+-- | --
+When | 
+Why | The i-Interface label is for items related to the interface and experience of the HUU application.
+How |
 
 List of Variations:
 Label | Description
@@ -204,7 +196,11 @@ i-Interface: Host Interface | Items related to the Host interface & experience.
 i-Interface: Master Admin Coordinators | Items specific to Master Admin Coordinators
 
 #### Section
-The Section label is used for relating issues to the relevant [Major Flows Section](https://www.figma.com/design/BNWqZk8SHKbtN1nw8BB7VM/HUU-Everything-Figma-Nov-2022?node-id=2353-17312)
+Ask Yourself | Answer
+-- | --
+When |
+Why | The Section label is used for relating issues to the relevant [Major Flows Section](https://www.figma.com/design/BNWqZk8SHKbtN1nw8BB7VM/HUU-Everything-Figma-Nov-2022?node-id=2353-17312)
+How |
 
 List of Variations:
 Label | Description
@@ -216,13 +212,67 @@ Section: 4 | Related to Major Flows Section 4: Relationship Management / Monitor
 Section: 5 | Related to Major Flows Section 5: Relationship Termination Processes
 Section: 6 | Related to Major Flows Section 6: Special Cases
 
-<!--EndFragment-->
-</body>
-</html>
 ### Teams and Reviews
 #### Ready for
+Ask Yourself | Answer
+-- | --
+When | If you need help/feedback/review from a team/lead on an issue you have added to the "For Review/Feedback Needed" column.
+Why | The "Ready for" label allows for the appropriate team/lead to easily filter and identify issues which they are being asked to help/review/provide feedback for.
+How | The different variations of the "Ready for" label specify different teams/leads that can help/review/provide feedback for your issue.
+
+List of Variations:
+Label | Description
+-- | --
+Ready for: Design Lead | Issues which need review by a Design Lead before it is ready for the Prioritized Backlog
+Ready for: Dev Lead | Issues which need review by a Dev Lead before it is ready for the Prioritized Backlog
+Ready for: Product | Issues which need review by Product before it is ready for the Prioritized Backlog
+Ready for: Research Lead | Issues which need review by a Design Lead before it is ready for the Prioritized Backlog
+
 #### Role
+Ask Yourself | Answer
+-- | --
+When | All issues should have a Role label
+Why | The Role label allows for teams to easily filter to see only the issues that their team owns
+How | There should only be one Role per issue
+
+List of Variations:
+Label | Description
+-- | --
+Role: Back End |
+Role: Data Science |
+Role: Design |
+Role: DevOps |
+Role: Front End |
+Role: missing | 
+Role: PM | 
+Role: Research | 
+Role: UI/UX | To be deprecated, being split into Design and Research. See #704
 
 ### Other Labels
+Label | Description
+-- | --
+bug | Something isn't working
+Code Design |  
+Common | common process or feature appears across all users
+dependencies | Pull requests that update a dependency file
+Dependency |  
+documentation | Improvements or additions to documentation
+draft |  
+duplicate | This issue or pull request already exists
+enhancement | New feature or request
+Epics |  
+Goals |  
+good first issue | Good for newcomers
+help wanted | Extra attention is needed
+invalid | This doesn't seem right
+javascript | Pull requests that update Javascript code
+Main |  
+Performance |  
+python | Pull requests that update Python code
+requirements |  
+Research |  
+Rewrite Issue |  
+User Stories |  
+wontfix | This will not be worked on
 
 ## Milestones
