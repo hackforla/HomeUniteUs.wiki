@@ -96,9 +96,11 @@ User Stories currently follow a consistent format.
 ### Epics
 
 ## Assignees
+There should only be one person Assigned to each issue. They should be the one responsible for completing the work in the issue.
 
 ## Labels
 
-## Roles
+### Features
+### Roles
 
 ## Milestones
