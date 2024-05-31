@@ -99,8 +99,55 @@ User Stories currently follow a consistent format.
 There should only be one person Assigned to each issue. They should be the one responsible for completing the work in the issue.
 
 ## Labels
+Each issue should have the appropriate labels. 
 
-### Features
-### Roles
+Some labels are part of a category. Instructions for how and when to use labels are below.
+
+### Difficulty and Time
+#### Complexity
+When: 
+This label should primarily be used for Engineering/Development issues. 
+
+Why:
+The purpose of this label is to categorize issues by complexity so that developers can progress through the levels over time.
+
+How:
+See this [issue](https://github.com/hackforla/website/issues/4944) for a description of the progression of issue complexity for developers.
+
+#### points
+When: 
+This label should be used for all issues.
+
+Why:
+The purpose of this label is to estimate the amount of time an issue will take
+
+How:
+Each Points issue has a description with the range of hours that the points represent. Select the most appropriate Points amount based on your estimate of hours.
+
+List of Variations:
+Label | Description
+-- | --
+points: 1 | Can be done in 6 hours or less
+points: 2 | Can be done in 7-12 hours
+points: 3 | Can be done in 13-18 hours
+points: 5 | Can be done in 19-30 hours
+points: 8 | Can be done in 31-48 hours
+points: 13+ | Must be broken down into smaller issues
+
+<!--EndFragment-->
+</body>
+</html>
+
+### Features and Sections
+#### Feature
+#### p-Feature
+#### i-Interface
+#### Section
+
+### Teams and Reviews
+#### Ready for
+#### Role
+
+### Other Labels
 
 ## Milestones
