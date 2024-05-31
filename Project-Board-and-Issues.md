@@ -1,8 +1,8 @@
 # Overview
-The HUU team uses one [GitHub Project Board](https://github.com/hackforla/HomeUniteUs/projects/3) for all tasks, tickets, Epics, and User stories, etc. for all teams.
+The HUU team uses one [GitHub Project Board](https://github.com/hackforla/HomeUniteUs/projects/3), creating tasks, tickets, Epics, and User stories, etc. as Issues for all teams.
 
 # Project Board
-Our Project Board is a Kanban style board, which organized cards into columns.
+Our Project Board is a Kanban style board, which organizes cards into columns.
 
 ## Columns
 The columns are broadly used as Statuses for the cards/issues within them
