@@ -10,7 +10,7 @@ The columns are broadly used as Statuses for the cards/issues within them
 ### Typical column flow for issues
 
 ### Start Here
-This column (was) used for helpful tips/links for anyone who might be using the board. Those tips will be moved to the Wiki.
+This column (was) used for helpful tips/links for anyone who might be using the board. Those tips will be moved to the Wiki (see #705).
 
 ### Recurring Items
 This column is for Issues that are left open to be used on an ongoing basis. For example Agendas, Recurring Checklists, Onboarding/Offboarding, General Questions.
