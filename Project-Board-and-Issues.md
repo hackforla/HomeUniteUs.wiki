@@ -106,7 +106,7 @@ Some labels are part of a category. Instructions for how and when to use labels 
 ### Difficulty and Time
 #### Complexity
 When: 
-This label should primarily be used for Engineering/Development issues. 
+Complexity labels should primarily be used for Engineering/Development issues. 
 
 Why:
 The purpose of this label is to categorize issues by complexity so that developers can progress through the levels over time.
@@ -116,10 +116,10 @@ See this [issue](https://github.com/hackforla/website/issues/4944) for a descrip
 
 #### Points
 When: 
-This label should be used for all issues.
+Points labels should be used for all issues.
 
 Why:
-The purpose of this label is to estimate the amount of time an issue will take
+Points labels are used to estimate the amount of time an issue will take.
 
 How:
 Each Points issue has a description with the range of hours that the points represent. Select the most appropriate Points amount based on your estimate of hours.
@@ -134,16 +134,92 @@ points: 5 | Can be done in 19-30 hours
 points: 8 | Can be done in 31-48 hours
 points: 13+ | Must be broken down into smaller issues
 
+### Features and Sections
+#### Feature
+When:
+
+Why:
+The Feature labels are meant to relate issues to functionality for the HUU application. 
+
+How:
+The labels are based on the [Master User Stories](https://docs.google.com/document/d/1633cnk9ZnuUbbYv8psokNkSUiAXHpbvxi4tbLGPLnQY/edit?usp=sharing) document
+
+List of Variations:
+Label | Description
+-- | --
+Feature: Accessibility | Enhancements to website accessibility
+Feature: Administrative | Administrative chores, etc...
+Feature: Agenda |  
+Feature: Analytics |  
+Feature: Architecture |  
+Feature: Board/Github Maintenance | Repeated project board maintenance
+Feature: Design System |  
+Feature: Infrastructure | Changes to site technical Architecture
+Feature: Missing |  
+Feature: Refactoring |  
+Feature: Security/Regulatory Compliance |  
+Feature: Tech Debt |  
+Feature: Testing |  
+Feature: Wiki |  
+
+#### p-Feature
+Similar to the "Feature" label, "p-Feature" are features which are end user facing.
+
+List of Variations:
+Label | Description
+-- | --
+p-Feature: Accept/Reject |  
+p-Feature: Application Guest |  
+p-Feature: Application Host |  
+p-Feature: Calendaring |  
+p-Feature: Dashboard Admin Coordinator |  
+p-Feature: Dashboard Coordinator |  
+p-Feature: Dashboard Guest |  
+p-Feature: Dashboard Host |  
+p-Feature: Guest Bookmarking Hosts |  
+p-Feature: Guest Dashboard |  
+p-Feature: Guest Registration | Issue related to Guest Registration
+p-Feature: Host dashboard |  
+p-Feature: Host Registration | Issue related to Host Registration
+p-Feature: IAM | Identity Access Management
+p-Feature: Landing Page |  
+p-Feature: Matching |  
+p-Feature: Profile Coordinator |  
+p-Feature: Profile Guest |  
+p-Feature: Profile Host |  
+
+#### i-Interface
+When:
+
+Why:
+The i-Interface label is for items related to the interface and experience of the HUU application.
+
+How:
+
+List of Variations:
+Label | Description
+-- | --
+i-Interface: Coordinator Interface | Items related to the Coordinator interface & experience.
+i-Interface: Guest Interface | Items related to the Guest interface & experience.
+i-Interface: Host Interface | Items related to the Host interface & experience.
+i-Interface: Master Admin Coordinators | Items specific to Master Admin Coordinators
+
+#### Section
+The Section label is used for relating issues to the relevant [Major Flows Section](https://www.figma.com/design/BNWqZk8SHKbtN1nw8BB7VM/HUU-Everything-Figma-Nov-2022?node-id=2353-17312)
+
+List of Variations:
+Label | Description
+-- | --
+Section: 1 | Related to Major Flows Section 1: Account Creation
+Section: 2 | Related to Major Flows Section 2: Application & Onboarding Process
+Section: 3 | Related to Major Flows Section 3: Matchmaking / Relationship Creation Process
+Section: 4 | Related to Major Flows Section 4: Relationship Management / Monitoring Process
+Section: 5 | Related to Major Flows Section 5: Relationship Termination Processes
+Section: 6 | Related to Major Flows Section 6: Special Cases
+
 <!--EndFragment-->
 </body>
 </html>
-
-### Features and Sections
-#### Feature
-#### p-Feature
-#### i-Interface
-#### Section
-
 ### Teams and Reviews
 #### Ready for
 #### Role
