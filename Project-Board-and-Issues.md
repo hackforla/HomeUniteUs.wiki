@@ -114,7 +114,7 @@ The purpose of this label is to categorize issues by complexity so that develope
 How:
 See this [issue](https://github.com/hackforla/website/issues/4944) for a description of the progression of issue complexity for developers.
 
-#### points
+#### Points
 When: 
 This label should be used for all issues.
 
