@@ -30,24 +30,60 @@ All issues in the Ice Box should have a dependency issue that is a blocker so th
 This column is for all issues that are newly created or coming out of the icebox that need to be reviewed by Product to make sure they are complete and prioritized.
 
 ### Prioritized Backlog
+This column is for Features that are ready to work and a priority. This column should be prioritized from top to bottom by most important at the top.
 
 ### In Progress
+This column is for tasks that are actively being worked on by an individual team member and have been assigned to them in the issue.
 
 ### For Review/Feedback Needed
+This column is for Issues which need review or feedback in order for the person assigned to progress towards completing the issue. This column is also used as a "Blocked" column.
+
+Any Issues in this column should use one of the following labels, so the appropriate team/lead can easily find it:
+- Ready for Product
+- Ready for Dev Lead
+- Ready for Design Lead
+- Ready for Research Lead
 
 ### User Acceptance Testing
+This column is for features that are ready to proceed with User Acceptance Testing, so that we can confirm that the feature is working effectively for Users.
 
 ### Done
+This column is for Issues that are complete. There should not be any work left to be performed for these Issues.
+
+All issues in this column should be marked as Closed.
 
 ### Out of Scope
+This column is for Issues that were created but determined to be out of scope
+
+All issues in this column should be marked as Closed.
 
 ### Legacy Tickets
+This column is for Issues [DESCRIPTION NEEDED]
 
 # Issues
 
 ## Formatting
 
 ### General Issues/Tasks
+For general issues/tasks, the Blank Issue Template can be used. It can be selected from the Templates list when creating a new Issue. It is also pasted below:
+```
+**UPDATE LABELS: Add the following labels to each new issue, and remove defaults:**
+* Role
+* Feature
+* Points 
+* Milestone
+
+### Overview
+REPLACE THIS TEXT -Text here that clearly states the purpose of this issue in 2 sentences or less.
+
+### Action Items
+REPLACE THIS TEXT -If this is the beginning of the task this is most likely something to be researched and documented.
+
+REPLACE THIS TEXT -If the issue has already been researched, and the course of action is clear, this will describe the steps.  However, if the steps can be divided into tasks for more than one person, we recommend dividing it up into separate issues, or assigning it as a pair programming task.
+
+### Resources/Instructions
+REPLACE THIS TEXT -If there is a website which has documentation that helps with this issue provide the link(s) here. For example, a link to Figma, if applicable.
+```
 
 ### User Stories
 
