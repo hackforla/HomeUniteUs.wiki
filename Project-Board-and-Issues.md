@@ -276,11 +276,13 @@ User Stories |  
 wontfix | This will not be worked on
 
 ## Milestones
-[1- Setup project](https://github.com/hackforla/HomeUniteUs/milestone/5)
-[5-Stakeholder Demo](https://github.com/hackforla/HomeUniteUs/milestone/14)
-[6- MVP](https://github.com/hackforla/HomeUniteUs/milestone/10)
-[7- Post MVP](https://github.com/hackforla/HomeUniteUs/milestone/7)
-[Legal Compliance](https://github.com/hackforla/HomeUniteUs/milestone/15)
-[x- Continuous](https://github.com/hackforla/HomeUniteUs/milestone/8)
-[y - Cleanup](https://github.com/hackforla/HomeUniteUs/milestone/13)
+Milestone | Description
+-- | --
+[1- Setup project](https://github.com/hackforla/HomeUniteUs/milestone/5) |
+[5-Stakeholder Demo](https://github.com/hackforla/HomeUniteUs/milestone/14) |
+[6- MVP](https://github.com/hackforla/HomeUniteUs/milestone/10) |
+[7- Post MVP](https://github.com/hackforla/HomeUniteUs/milestone/7) |
+[Legal Compliance](https://github.com/hackforla/HomeUniteUs/milestone/15) |
+[x- Continuous](https://github.com/hackforla/HomeUniteUs/milestone/8) |
+[y - Cleanup](https://github.com/hackforla/HomeUniteUs/milestone/13) |
 
