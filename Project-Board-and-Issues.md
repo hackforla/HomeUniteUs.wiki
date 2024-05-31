@@ -86,6 +86,12 @@ REPLACE THIS TEXT -If there is a website which has documentation that helps with
 ```
 
 ### User Stories
+User Stories currently follow a consistent format. 
+
+[This document](https://docs.google.com/document/d/1CDnbjpVZmDwEAgmg0wnCpiaLXgPH12f2k--PJWGJwJM/edit) has been created to document the current User Story Template.
+- This template still needs to be reviewed
+- The template currently has a lot of sections, could maybe be cut down
+- Once the template is finalized it should be added to the [Issue Templates](https://github.com/hackforla/HomeUniteUs/tree/main/.github/ISSUE_TEMPLATE)
 
 ### Epics
 
