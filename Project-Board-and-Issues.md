@@ -1,25 +1,24 @@
 # Overview
 The HUU team uses one [GitHub Project Board](https://github.com/hackforla/HomeUniteUs/projects/3) for all tasks, tickets, Epics, and User stories, etc. for all teams.
 
-## Project Board
+# Project Board
 
-### Columns
+## Columns
 
-## Issues
+# Issues
 
-### Formatting
+## Formatting
 
-#### General Issues/Tasks
+### General Issues/Tasks
 
-#### User Stories
+### User Stories
 
-#### Epics
+### Epics
 
-### Assignees
+## Assignees
 
-### Labels
+## Labels
 
-#### Roles
+## Roles
 
-
-### Milestones
+## Milestones
