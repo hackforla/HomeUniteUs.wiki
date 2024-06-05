@@ -4,7 +4,7 @@ The HUU team uses one [GitHub Project Board](https://github.com/hackforla/HomeUn
 # Project Board
 Our Project Board is a Kanban style board, which organizes cards into columns.
 
-## Columns
+## Columns/Statuses
 The columns are broadly used as Statuses for the cards/issues within them
 
 ### Typical column flow for issues
