@@ -57,6 +57,13 @@ This column is for Issues [DESCRIPTION NEEDED]
 
 # Issues
 
+## Closing Issues
+### Close as completed
+### Close as not planned
+
+## Comments
+### Saved Replies
+
 ## Milestones
 Milestone | Description
 -- | --
