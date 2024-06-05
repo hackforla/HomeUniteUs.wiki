@@ -52,11 +52,6 @@ This column is for Issues that are complete. There should not be any work left t
 
 All issues in this column should be marked as Closed.
 
-### Out of Scope
-This column is for Issues that were created but determined to be out of scope
-
-All issues in this column should be marked as Closed.
-
 ### Legacy Tickets
 This column is for Issues [DESCRIPTION NEEDED]
 
