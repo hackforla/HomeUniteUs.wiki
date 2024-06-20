@@ -1,5 +1,6 @@
 This is a sample volunteer opening card. (need to confirm if this is still applicable in the new process post GitHub board migration)
 
+<details><summary>Text for recruitment process</summary>
 <p>
 
 <img src="https://user-images.githubusercontent.com/26660349/114799694-38cb3a80-9d66-11eb-8b08-78bdc1b653b3.png" />
@@ -23,3 +24,4 @@ Contact Regan
 
 
 </p>
+</details> 
