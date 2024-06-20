@@ -7,6 +7,7 @@ Our Project Board is a Kanban style board, which organizes cards into columns.
 ##
 ### Weekly Tasks:
 These issues are for recurring meetings and tasks on a weekly basis.
+
 [All Team Meeting Agenda](https://github.com/hackforla/HomeUniteUs/issues/691)
 [PM Meeting Agenda](https://github.com/hackforla/HomeUniteUs/issues/692)
 [PM/Org Meeting Agenda](https://github.com/hackforla/HomeUniteUs/issues/364)
