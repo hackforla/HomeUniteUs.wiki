@@ -19,6 +19,21 @@ Please see the links below for more details about the project, and how to get in
 ## [Home Unite Us Google Drive](https://drive.google.com/drive/folders/0AOCRQk8utMIyUk9PVA)
 
 ## [Team Roster](https://docs.google.com/spreadsheets/d/1Qp0iLv5Bvafip9y8gu9AUy2d5800916ybJ4_YElmyYM)
+
+### Meeting Times And Links
+
+#### PM/Org Meeting:
+Every Tuesday at 6:30PM Pacific
+
+#### General Team Meeting:
+Every Tuesday at 7:00PM Pacific
+
+#### PM Team Meeting:
+Every Thursday at 7:00 PM Pacific
+
+#### Design Team Meeting:
+
+#### Engineering Team Meeting:
    
 ## Stakeholders
 Point Source Youth [PSY] (National Stakeholder)
