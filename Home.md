@@ -20,7 +20,7 @@ Please see the links below for more details about the project, and how to get in
 
 ## [Team Roster](https://docs.google.com/spreadsheets/d/1Qp0iLv5Bvafip9y8gu9AUy2d5800916ybJ4_YElmyYM)
 
-### Meeting Times And Links
+### Meeting Times
 
 #### PM/Org Meeting:
 Every Tuesday at 6:30PM Pacific
