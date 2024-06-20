@@ -20,20 +20,22 @@ Please see the links below for more details about the project, and how to get in
 
 ## [Team Roster](https://docs.google.com/spreadsheets/d/1Qp0iLv5Bvafip9y8gu9AUy2d5800916ybJ4_YElmyYM)
 
-### Meeting Times
+## Meeting Times
 
-#### PM/Org Meeting:
+### PM/Org Meeting:
 Every Tuesday at 6:30PM Pacific
 
-#### General Team Meeting:
+### General Team Meeting:
 Every Tuesday at 7:00PM Pacific
 
-#### PM Team Meeting:
+### PM Team Meeting:
 Every Thursday at 7:00 PM Pacific
 
-#### Design Team Meeting:
+### Design Team Meeting:
+-
 
-#### Engineering Team Meeting:
+### Engineering Team Meeting:
+-
    
 ## Stakeholders
 Point Source Youth [PSY] (National Stakeholder)
