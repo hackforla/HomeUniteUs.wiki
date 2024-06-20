@@ -15,6 +15,9 @@
 - [Product Requirements & Documentation](https://github.com/hackforla/HomeUniteUs/wiki/Product-Requirements-&-Documentation)
 - [Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
 
+### Design
+- 
+
 ### Technical Documentation and Research
 - [Research for Issue #577](https://github.com/hackforla/HomeUniteUs/wiki/Research-for-Issue-%23577)
 
