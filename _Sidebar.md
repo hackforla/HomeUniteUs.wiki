@@ -1,18 +1,12 @@
 ### [Home](https://github.com/hackforla/HomeUniteUs/wiki)
 
 ### [Joining the Team](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team)
-
-[Copywriter](https://github.com/hackforla/HomeUniteUs/wiki/Copywriter)
-
-[Data Scientist](https://github.com/hackforla/HomeUniteUs/wiki/Data-Scientist)
-
-[DevOps](https://github.com/hackforla/HomeUniteUs/wiki/DevOps)
-
-[Product Manager](https://github.com/hackforla/HomeUniteUs/wiki/Product-Manager)
-
-[UI UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
-
-[Web Developer](https://github.com/hackforla/HomeUniteUs/wiki/Web-Developer)
+- [Copywriter](https://github.com/hackforla/HomeUniteUs/wiki/Copywriter)
+- [Data Scientist](https://github.com/hackforla/HomeUniteUs/wiki/Data-Scientist)
+- [DevOps](https://github.com/hackforla/HomeUniteUs/wiki/DevOps)
+- [Product Manager](https://github.com/hackforla/HomeUniteUs/wiki/Product-Manager)
+- [UI UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
+- [Web Developer](https://github.com/hackforla/HomeUniteUs/wiki/Web-Developer)
 
 ### [Vision and Roadmap](https://github.com/hackforla/HomeUniteUs/wiki/Vision-and-Roadmap)
 ### [Project Board and Issues](https://github.com/hackforla/HomeUniteUs/wiki/Project-Board-and-Issues)
