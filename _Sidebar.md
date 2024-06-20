@@ -8,24 +8,19 @@
 - [UI UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
 - [Web Developer](https://github.com/hackforla/HomeUniteUs/wiki/Web-Developer)
 
-### [Vision and Roadmap](https://github.com/hackforla/HomeUniteUs/wiki/Vision-and-Roadmap)
-### [Project Board and Issues](https://github.com/hackforla/HomeUniteUs/wiki/Project-Board-and-Issues)
-### [Key Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
-### [Product Requirements & Documentation](https://github.com/hackforla/HomeUniteUs/wiki/Product-Requirements-&-Documentation)
-### [Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
+### Project
+- [Vision and Roadmap](https://github.com/hackforla/HomeUniteUs/wiki/Vision-and-Roadmap)
+- [Project Board and Issues](https://github.com/hackforla/HomeUniteUs/wiki/Project-Board-and-Issues)
+- [Key Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
+- [Product Requirements & Documentation](https://github.com/hackforla/HomeUniteUs/wiki/Product-Requirements-&-Documentation)
+- [Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
 
 ### Technical Documentation and Research
-
-[Research for Issue #577](https://github.com/hackforla/HomeUniteUs/wiki/Research-for-Issue-%23577)
+- [Research for Issue #577](https://github.com/hackforla/HomeUniteUs/wiki/Research-for-Issue-%23577)
 
 ### Placeholder Pages
-`Pages that still need to be built`
-
-[Home Unite Us User Guide](https://github.com/hackforla/HomeUniteUs/wiki/Home-Unite-Us-User-Guide)
-
-[Resources](https://github.com/hackforla/HomeUniteUs/wiki/Resources)
+- [Home Unite Us User Guide](https://github.com/hackforla/HomeUniteUs/wiki/Home-Unite-Us-User-Guide)
+- [Resources](https://github.com/hackforla/HomeUniteUs/wiki/Resources)
 
 ### Broken Pages
-`Pages which need to be fixed or removed`
-
-[Host Home Proof of Concept](https://github.com/hackforla/HomeUniteUs/wiki/Host-Home-Proof-of-Concept)
+- [Host Home Proof of Concept](https://github.com/hackforla/HomeUniteUs/wiki/Host-Home-Proof-of-Concept)
