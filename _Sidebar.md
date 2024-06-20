@@ -28,9 +28,10 @@ Top Level Pages which are mostly current
 
 # Placeholder Pages
 Pages that still need to be built
-## [Home Unite Us User Guide](https://github.com/hackforla/HomeUniteUs/wiki/Home-Unite-Us-User-Guide)
-## [Resources](https://github.com/hackforla/HomeUniteUs/wiki/Resources)
+[Home Unite Us User Guide](https://github.com/hackforla/HomeUniteUs/wiki/Home-Unite-Us-User-Guide)
+
+[Resources](https://github.com/hackforla/HomeUniteUs/wiki/Resources)
 
 # Broken Pages
 Pages which need to be fixed or removed
-## [Host Home Proof of Concept](https://github.com/hackforla/HomeUniteUs/wiki/Host-Home-Proof-of-Concept)
+[Host Home Proof of Concept](https://github.com/hackforla/HomeUniteUs/wiki/Host-Home-Proof-of-Concept)
