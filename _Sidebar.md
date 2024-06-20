@@ -14,7 +14,8 @@
 - [Key Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
 - [Product Requirements & Documentation](https://github.com/hackforla/HomeUniteUs/wiki/Product-Requirements-&-Documentation)
 - [Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
-- [Recruitment]
+- [Recruitment and Onboarding](https://github.com/hackforla/HomeUniteUs/wiki/Recruitment-and-Onboarding)
+
 ### Design
 - [Figma Links](https://github.com/hackforla/HomeUniteUs/wiki/Figma-Links)
 
