@@ -36,6 +36,17 @@ Every Thursday at 7:00 PM Pacific
 
 ### Engineering Team Meeting:
 -
+
+## Current Links to site
+[Development Site](https://dev.homeunite.us) - where we accept prs
+
+[Test Site (not working)](https://test.homeunite.us) - where we push prs to for stakeholder acceptance
+
+[Production Site](https://homeunite.us) - live site
+
+original spy demo (frozen) -> Please bring this back
+
+[Temporary login (not working)](https://homeuniteus.lacommunity.site/) 
    
 ## Stakeholders
 Point Source Youth [PSY] (National Stakeholder)
