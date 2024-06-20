@@ -1,5 +1,3 @@
-# Active Pages
-`Pages which are mostly current`
 ## [Home](https://github.com/hackforla/HomeUniteUs/wiki)
 
 ## [Joining the Team](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team)
