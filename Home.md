@@ -23,13 +23,13 @@ Please see the links below for more details about the project, and how to get in
 ## Meeting Times
 
 ### PM/Org Meeting:
-Every Tuesday at 6:30PM Pacific
+Every Tuesday at 6:00PM Pacific
 
 ### General Team Meeting:
-Every Tuesday at 7:00PM Pacific
+Every Tuesday at 6:30PM Pacific
 
 ### PM Team Meeting:
-Every Thursday at 7:00 PM Pacific
+Every Thursday at 6:00 PM Pacific
 
 ### Design Team Meeting:
 -
