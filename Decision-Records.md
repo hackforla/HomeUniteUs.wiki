@@ -20,6 +20,7 @@ This is a [Decision Record](https://github.com/hackforla/website/wiki/Decision-R
 ```
 
 ## List of Decisions to Adopt a Solution
-- [DR: How to pass off an issue that needs follow up by a lead](https://github.com/hackforla/website/wiki/DR:-How-to-pass-off-an-issue-that-needs-follow-up-by-a-lead)
+- 
 
 ## List of Decisions to NOT Adopt a Solution
+-
