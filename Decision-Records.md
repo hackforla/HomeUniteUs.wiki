@@ -7,7 +7,7 @@
 - Copy the template below to the page and fill out the details.
 - Add the link to the page you created in the appropriate section below
   - If we are adopting the solution: [List of Decisions to Adopt a Solution](https://github.com/hackforla/HomeUniteUs/wiki/Decision-Records#list-of-decisions-to-adopt-a-solution)
-  - If we are NOT adopting the solution:[List of Decisions to NOT Adopt a Solution](https://github.com/hackforla/HomeUniteUs/wiki/Decision-Records#list-of-decisions-to-not-adopt-a-solution)
+  - If we are NOT adopting the solution: [List of Decisions to NOT Adopt a Solution](https://github.com/hackforla/HomeUniteUs/wiki/Decision-Records#list-of-decisions-to-not-adopt-a-solution)
 
 ## Template:
 ```
