@@ -16,6 +16,7 @@
 ### Project
 <details>
 <summary>Project Links</summary>
+
 - [Vision and Roadmap](https://github.com/hackforla/HomeUniteUs/wiki/Vision-and-Roadmap)
 - [Project Board and Issues](https://github.com/hackforla/HomeUniteUs/wiki/Project-Board-and-Issues)
 - [Key Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
