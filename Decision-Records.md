@@ -20,7 +20,7 @@ This is a [Decision Record](https://github.com/hackforla/HomeUniteUs/wiki/Decisi
 ```
 
 ## List of Decisions to Adopt a Solution
-- [Migrating-from-Flask-to-FastAPI](https://github.com/hackforla/HomeUniteUs/wiki/Migrating-from-Flask-to-FastAPI)
+- [Migrating from Flask to FastAPI](https://github.com/hackforla/HomeUniteUs/wiki/Migrating-from-Flask-to-FastAPI)
 
 ## List of Decisions to NOT Adopt a Solution
 -
