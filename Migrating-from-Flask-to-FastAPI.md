@@ -3,9 +3,8 @@
 This is a [Decision Record](https://github.com/hackforla/HomeUniteUs/wiki/Decision-Records). The decision was to Adopt aka migrate from Flask to FastAPI.
 
 #### Issue
-Migrating the backend framework from Flask to FastAPI to improve performance, developer experience, and code maintainability.
-- #773
-- #777
+- [Issue #773](https://github.com/hackforla/HomeUniteUs/issues/773)
+- [Issue #777](https://github.com/hackforla/HomeUniteUs/issues/777)
 
 #### Problem Statement
 
