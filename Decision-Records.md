@@ -11,7 +11,7 @@
 
 ## Template:
 ```
-This is a [Decision Record](https://github.com/hackforla/website/wiki/Decision-Records). The decision was to [choose one: Adopt or Not Adopt].
+This is a [Decision Record](https://github.com/hackforla/HomeUniteUs/wiki/Decision-Records). The decision was to [choose one: Adopt or Not Adopt].
 
 #### Issue 
 #### Problem Statement
