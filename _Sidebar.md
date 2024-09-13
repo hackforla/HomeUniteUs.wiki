@@ -26,6 +26,9 @@
 
 </details>
 
+### Engineering
+- [Guide for New Developers](https://github.com/hackforla/HomeUniteUs/wiki/Guide-for-New-Developers)
+
 ### Design
 - [Figma Links](https://github.com/hackforla/HomeUniteUs/wiki/Figma-Links)
 
