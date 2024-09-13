@@ -31,11 +31,8 @@ Here is an overview of the key directories and files in the project:
 HomeUniteUs/
 │
 ├── /app/             # Frontend code (React)
-├── /api/             # Backend code (Python/Flask)
-├── /config/          # Configuration files
+├── /api/             # Backend code (Python/Flask, started converting to FastAPI Sept 2024)
 ├── /scripts/         # Utility scripts for deployment or development
-├── /tests/           # Unit and integration tests
-├── .env.example      # Environment variable template
 ├── README.md         # Project overview and setup instructions
 └── docker-compose.yml # Docker configuration for local development
 ```
