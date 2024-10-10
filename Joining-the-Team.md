@@ -18,7 +18,7 @@ Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to
    1. Accept the Google Calendar invitation(s)
    1. Lead PM will add you to other resources, and follow up with you about next steps.  In the meantime go onto the items below:
 1. Review the Home Unite Us [wiki](https://github.com/hackforla/HomeUniteUs/wiki) for context on the project, vision, and roadmap. 
-1. Review the Home Unite Us [Project Board](https://github.com/hackforla/HomeUniteUs/projects/3) and items in the In-Progress column to see what the team is working on. Issues on the GitHub board are the source of truth for development. Review this [example Epic](https://github.com/hackforla/HomeUniteUs/issues/439) to become familiar with the structure of our product requirement documents. 
+1. Review the Home Unite Us [Project Board](https://github.com/orgs/hackforla/projects/62/views/1) and items in the In-Progress column to see what the team is working on. Issues on the GitHub board are the source of truth for development. Review this [example Epic](https://github.com/hackforla/HomeUniteUs/issues/439) to become familiar with the structure of our product requirement documents. 
 1. Complete the [Home Unite Us feedback form](https://forms.gle/t6cJ8g54b3sSKoYPA) to provide feedback on the onboarding process.
 
 ***
