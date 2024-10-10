@@ -9,11 +9,9 @@ Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to
 1. Pre-requisite: Complete the Hack for LA Onboarding Process
    - Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started).  
    - Complete the [Hack for LA onboarding process](https://www.hackforla.org/getting-started#step-1). 
-2. Review the open roles by team
-   - [UI/UX Design](https://github.com/hackforla/UI-UX/projects/3#card-86603180)
-   - [Engineering](https://github.com/hackforla/engineering/projects/2)
-   - [Product Management](https://github.com/hackforla/product-management/projects/8) 
-   - If there is an open role on Home Unite Us, reach out on Slack to the contact listed on the role. If there is not an open role on Home Unite Us, check out open roles for other projects or keep an eye out for future openings on Home Unite Us.
+2. Review our open roles
+   - [HfLA Open Roles, Home Unite Us](https://github.com/orgs/hackforla/projects/67/views/1?filterQuery=repo%3A%22hackforla%2FHomeUniteUs%22)
+   - If there is an open role on Home Unite Us, reach out on Slack to the contact listed on the role. If there is not an open role on Home Unite Us, check out [HfLA Open Roles for all projects](https://github.com/orgs/hackforla/projects/67).
 3. Complete the Home Unite Us [Onboarding Form](https://forms.gle/CQDYHN3B1SrQqW9t6)
 4. Join the [#home-unite-us](https://hackforla.slack.com/archives/CRWUG7X0C) Slack channel and introduce yourself. 
    - Join #[home-unite-us-design](https://hackforla.slack.com/archives/C013XHCE99Q) , [home-unite-us-dev](https://hackforla.slack.com/archives/C014MBV6788), and [home-unite-us-pm](https://hackforla.slack.com/archives/C03QPG1B1K2)
