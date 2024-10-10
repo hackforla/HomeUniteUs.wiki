@@ -38,4 +38,7 @@ Welcome to the team! After completing the other [onboarding steps](https://githu
 
 ## Back-end workstation setup:
 
+## Find Issues to work on (start with the smallest available and work your way up)
+-[HUU: Project Board, Engineeering tab, small issue](https://github.com/orgs/hackforla/projects/62/views/14?filterQuery=label%3A%22Role%3A+Front+End%22%2C%22Role%3A+Back+End%22%2C%22Role%3A+DevOps%22%2C%22Role%3A+Data+Science%22+-status%3A%22Recurring+Items%22+status%3A%22Prioritized+Backlog%22+label%3A%22Complexity%3A+Small%22)
+-[HUU: Project Board, Engineeering tab, medium issue]
 
