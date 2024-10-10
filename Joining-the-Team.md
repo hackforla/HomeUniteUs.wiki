@@ -9,16 +9,15 @@ Welcome to the Hack for LA HomeUnite.Us team! This guide will help get you up to
 1. Pre-requisite: Complete the Hack for LA Onboarding Process
    - Read the [Guide for New Volunteers](https://github.com/hackforla/getting-started).  
    - Complete the [Hack for LA onboarding process](https://www.hackforla.org/getting-started#step-1). 
-2. Review our open roles
+1. Review our open roles
    - [HfLA Open Roles, Home Unite Us](https://github.com/orgs/hackforla/projects/67/views/1?filterQuery=repo%3A%22hackforla%2FHomeUniteUs%22)
    - If there is an open role on Home Unite Us, reach out on Slack to the contact listed on the role. If there is not an open role on Home Unite Us, check out [HfLA Open Roles for all projects](https://github.com/orgs/hackforla/projects/67).
-3. Complete the Home Unite Us [Onboarding Form](https://forms.gle/CQDYHN3B1SrQqW9t6)
-4. Join the [#home-unite-us](https://hackforla.slack.com/archives/CRWUG7X0C) Slack channel and introduce yourself. 
-   - Join #[home-unite-us-design](https://hackforla.slack.com/archives/C013XHCE99Q) , [home-unite-us-dev](https://hackforla.slack.com/archives/C014MBV6788), and [home-unite-us-pm](https://hackforla.slack.com/archives/C03QPG1B1K2)
-5. Accept the Google Drive and Calendar invitations
-6. Review the Home Unite Us [wiki](https://github.com/hackforla/HomeUniteUs/wiki) for context on the project, vision, and roadmap. 
-7. Review the Home Unite Us [Project Board](https://github.com/hackforla/HomeUniteUs/projects/3) and items in the In-Progress column to see what the team is working on. Issues on the GitHub board are the source of truth for development. Review this [example Epic](https://github.com/hackforla/HomeUniteUs/issues/439) to become familiar with the structure of our product requirement documents. 
-8. Complete the [Home Unite Us feedback form](https://forms.gle/t6cJ8g54b3sSKoYPA) to provide feedback on the onboarding process.
+1. Join the [#home-unite-us](https://hackforla.slack.com/archives/CRWUG7X0C) Slack channel and introduce yourself. 
+(https://hackforla.slack.com/archives/C014MBV6788), and [home-unite-us-pm](https://hackforla.slack.com/archives/C03QPG1B1K2)
+1. Accept the Google Drive and Calendar invitations
+1. Review the Home Unite Us [wiki](https://github.com/hackforla/HomeUniteUs/wiki) for context on the project, vision, and roadmap. 
+1. Review the Home Unite Us [Project Board](https://github.com/hackforla/HomeUniteUs/projects/3) and items in the In-Progress column to see what the team is working on. Issues on the GitHub board are the source of truth for development. Review this [example Epic](https://github.com/hackforla/HomeUniteUs/issues/439) to become familiar with the structure of our product requirement documents. 
+1. Complete the [Home Unite Us feedback form](https://forms.gle/t6cJ8g54b3sSKoYPA) to provide feedback on the onboarding process.
 
 ***
 ### Who are you?
