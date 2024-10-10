@@ -1,4 +1,4 @@
-Welcome to the team! After completing the other [onboarding steps](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team), here's how to get started as a Web Developer with Hack for LA's HomeUniteUs project:
+Welcome to the team! After completing the other [onboarding steps](https://github.com/hackforla/HomeUniteUs/wiki/Joining-the-Team), here's how to get started as a Engineer with Hack for LA's HomeUniteUs project:
 
 ## Quick setup with Docker
 
