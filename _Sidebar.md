@@ -9,6 +9,7 @@
 - [DevOps](https://github.com/hackforla/HomeUniteUs/wiki/DevOps)
 - [Product Manager](https://github.com/hackforla/HomeUniteUs/wiki/Product-Manager)
 - [UI UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
+- [UX Researcher](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
 - [Web Developer](https://github.com/hackforla/HomeUniteUs/wiki/Web-Developer)
 
 </details>
