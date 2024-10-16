@@ -32,8 +32,10 @@ Every Tuesday at 6:30PM Pacific
 Every Thursday at 6:00 PM Pacific
 
 ### Design Team Meeting:
-Every Monday at 6:00 PM Pacific
+Every Monday at 6:30 PM Pacific
 
+### Research Team Meeting:
+Every Wednesday at 4:30 PM Pacific
 
 ### Engineering Team Meeting:
 -
