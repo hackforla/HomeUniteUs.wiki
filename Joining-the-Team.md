@@ -30,7 +30,7 @@ Click the link that applies to go to the wiki page for your role:
 
 [UI/UX Designer](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Designer)
 
-[UI/UX Research](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Research)
+[UX Research](https://github.com/hackforla/HomeUniteUs/wiki/UI-UX-Research)
 
 [Project or Product Manager](https://github.com/hackforla/HomeUniteUs/wiki/PM)
 
