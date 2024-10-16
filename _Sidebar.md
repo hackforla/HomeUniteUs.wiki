@@ -18,11 +18,11 @@
 <details>
 <summary>Project Links</summary>
 
-- [Vision and Roadmap](https://github.com/hackforla/HomeUniteUs/wiki/Vision-and-Roadmap)
-- [Project Board and Issues](https://github.com/hackforla/HomeUniteUs/wiki/Project-Board-and-Issues)
 - [Key Documents](https://github.com/hackforla/HomeUniteUs/wiki/Key-Documents)
-- [Product Requirements & Documentation](https://github.com/hackforla/HomeUniteUs/wiki/Product-Requirements-&-Documentation)
 - [Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
+- [Project Board and Issues](https://github.com/hackforla/HomeUniteUs/wiki/Project-Board-and-Issues)
+- [Vision and Roadmap](https://github.com/hackforla/HomeUniteUs/wiki/Vision-and-Roadmap)
+- [Product Requirements & Documentation](https://github.com/hackforla/HomeUniteUs/wiki/Product-Requirements-&-Documentation)
 - [Recruitment and Onboarding](https://github.com/hackforla/HomeUniteUs/wiki/Recruitment-and-Onboarding)
 
 </details>
@@ -31,9 +31,37 @@
 - [Guide for New Developers](https://github.com/hackforla/HomeUniteUs/wiki/Guide-for-New-Developers)
 
 ### Design
-- [Figma Links](https://github.com/hackforla/HomeUniteUs/wiki/Figma-Links)
+<details>
+<summary>Design Links</summary>
 
-### Technical Documentation and Research
+- [HUU Design Onboarding / Process / Best Practices](https://docs.google.com/presentation/d/1iogANsIY7hLrtn8jwxLqC6mwMJ0XaYVOkp14sS67tXI/edit?usp=sharing)
+- [Figma Project Link](https://www.figma.com/files/project/42170605)
+- [HUU Way of Working in Figma](https://www.figma.com/design/BNWqZk8SHKbtN1nw8BB7VM/HUU-Everything-Figma-Aug-2024?node-id=2353-17310)
+- [HUU Main Design File](https://www.figma.com/design/BNWqZk8SHKbtN1nw8BB7VM/HUU-Everything-Figma-Aug-2024?m=auto&t=zNjZV9yCzQlrwbST-6) 
+- [HUU Design System](https://www.figma.com/design/nkLHUAfSRsZtzrmLeDQhVD/Design-System_HUU?node-id=0-1&t=JbJ2kKzKdAmQaOoQ-1)
+- HUU Brand Style Guide
+- [HUU Design Google Folder](https://drive.google.com/drive/u/1/folders/1jMQxcaNea8LSXqkaTl0FGkKDED_Yz_7z)
+
+</details>
+
+
+### Research
+<details>
+<summary>Research Links</summary>
+
+- [HUU Research Onboarding / Process / Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit?usp=drive_link)
+- [Figma Project Link](https://www.figma.com/files/project/42170605)
+- [HUU Research Google Folder](https://drive.google.com/drive/folders/1TuL5vfyCsaf5CeH9y7I24Ypm7lRwWcBY?usp=drive_link)
+- [Resources for learning, how-tos, guides, ebooks for new researchers](https://drive.google.com/drive/folders/1RSu8kwAT8hclJVInf7fWD-xPv0KdHFKA?usp=drive_link)
+- HUU Research Roadmap
+- HUU Research Output Overview
+- HUU Research Guides & Templates
+
+
+</details>
+
+
+### Technical Documentation
 - [Decision Records](https://github.com/hackforla/HomeUniteUs/wiki/Decision-Records)
 - [Research for Issue #577](https://github.com/hackforla/HomeUniteUs/wiki/Research-for-Issue-%23577)
 
