@@ -2,7 +2,7 @@
 
 ### Welcome to Hack for LA's HomeUnite.Us project! 
 
-#### Our vision is to empower organizations to scale host home programs for homeless youth.
+#### Our mission is to empower organizations to scale life-changing host home programs for homeless youth, envisioning a future where every at-risk young person has a safe place to call home and the opportunity to thrive. By leveraging our technology, we help agencies optimize their host home programs, streamlining operations so program coordinators can dedicate more time to building meaningful relationships with youth and fostering long-term, transformative outcomes.
 
 We're working with our partners at Safe Place for Youth (SPY) to develop a workflow management tool, digitizing key moments within SPY’s Host Homes initiative to make the process scaleable, reduce institutional bias, and effectively capture data.
 
