@@ -23,7 +23,7 @@ Please see the links below for more details about the project, and how to get in
 ## Meeting Times
 
 ### PM/Org Meeting:
-Every Tuesday at 6:00PM Pacific
+Every Other Tuesday at 6:00PM Pacific
 
 ### General Team Meeting:
 Every Tuesday at 6:30PM Pacific
@@ -38,7 +38,7 @@ Every Monday at 6:30 PM Pacific
 Every Wednesday at 4:30 PM Pacific
 
 ### Engineering Team Meeting:
--
+Every Thursday at 5:30 PM Pacific
 
 ## Current Links to site
 [Development Site](https://dev.homeunite.us) - where we accept prs
