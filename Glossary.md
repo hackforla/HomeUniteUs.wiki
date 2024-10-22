@@ -7,8 +7,11 @@ Entries are sorted alphabetically.
 Bid- Action where Guest indicates they would like to stay at a specific Host's Home.
 ## C
 Case Manager - The case manager provides support for the Guest throughout the program.
+
 Co-Host - The secondary Host (example: spouse of the Host) who will also be housing the Guest.
+
 Co-Guest - The secondary Guest (example: spouse of the Guest) who will be sharing the home with the Guest and Host.
+
 Coordinator - The Coordinator maintains the overall Host Home program and serves as the main contact for Hosts.
 ## G
 Guest- A homeless youth (18-25) receiving support from a Case Manager and choosing a Host to live with for a temporary period of time.
