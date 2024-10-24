@@ -1,4 +1,4 @@
-# Welcome to the HomeUnite.Us glossary!
+# Welcome to the Home Unite Us glossary!
 
 Entries are sorted alphabetically.
 
