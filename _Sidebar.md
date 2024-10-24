@@ -50,7 +50,7 @@
 <details>
 <summary>Research Links</summary>
 
-- HUU Research Wiki
+- [HUU Research Wiki](https://github.com/hackforla/HomeUniteUs/wiki/HUU-Research-Wiki)
 - [HUU Research Onboarding / Process / Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit?usp=drive_link)
 - [Figma Project Link](https://www.figma.com/files/project/42170605)
 - [HUU Research Google Folder](https://drive.google.com/drive/folders/1TuL5vfyCsaf5CeH9y7I24Ypm7lRwWcBY?usp=drive_link)
