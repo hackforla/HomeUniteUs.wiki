@@ -4,9 +4,9 @@ The research team is currently collaborating with stakeholders to design a resea
 1. Researchers will compile stakeholder questions and research requests.
 2. Researchers will facilitate a workshop and ask stakeholders to plot their questions on a 2x2 plot known as the [NCredible Framework](https://medium.com/twig-fish/ncredible-research-positioning-the-power-and-potential-of-research-using-a-reflection-and-5373adc371c0).
 3. Workshop participants will identify and prioritize learning objectives related to groups of stakeholder questions. 
-4. Researchers will formalize these findings into a research roadmap that will be used to design specific research plans. 
+4. Researchers will organize these learning objectives into a research roadmap that will be used to track our research progress for the entire HUU project. 
 
-If you are a stakeholder looking to submit a research request, please see [Issue #825](https://github.com/hackforla/HomeUniteUs/issues/825).
+If you are a stakeholder (designers, PMs, engineers) looking to submit a research request, please see [Issue #825](https://github.com/hackforla/HomeUniteUs/issues/825).
 
 If you have questions about how the research team can help you or would like to learn more about the research process, please review [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204).
 
