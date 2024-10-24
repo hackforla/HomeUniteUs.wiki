@@ -1,0 +1,31 @@
+### Welcome! 
+
+The research team is currently collaborating with stakeholders to design a research roadmap. The process for designing this roadmap can be divided into the following steps:
+1. Researchers will compile stakeholder questions and research requests.
+2. Researchers will facilitate a workshop and ask stakeholders to plot their questions on a 2x2 plot known as the [NCredible Framework](https://medium.com/twig-fish/ncredible-research-positioning-the-power-and-potential-of-research-using-a-reflection-and-5373adc371c0).
+3. Workshop participants will identify and prioritize learning objectives related to groups of stakeholder questions. 
+4. Researchers will formalize these findings into a research roadmap that will be used to design specific research plans. 
+
+If you are a stakeholder looking to submit a research request, please see [Issue #825](https://github.com/hackforla/HomeUniteUs/issues/825).
+
+If you have questions about how the research team can help you or would like to learn more about the research process, please review [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204).
+
+### HUU Research Meetings
+
+The research team currently meets on Wednesdays at 4:30 PM Pacific. 
+
+[HUU: Research Agenda and Meeting Minutes #823](https://github.com/hackforla/HomeUniteUs/issues/823)
+
+### Resources
+
+[HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204)
+
+[HUU Research Figma File](https://www.figma.com/board/8mJIgLxnJRYnwiruGb4Nk9/HUU-Research?t=u7sxsGLKPDygxu9F-0)
+
+[HUU Research GoogleDrive Folder](https://drive.google.com/drive/u/0/folders/1TuL5vfyCsaf5CeH9y7I24Ypm7lRwWcBY)
+
+[UX Research Templates for the HUU Team](https://drive.google.com/drive/u/0/folders/1QPWPy5f2FDY6Ca3Rt_TVAQTAJ_KumWiy)
+
+[Research Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
+
+
