@@ -24,7 +24,7 @@ The research team currently meets on Wednesdays at 4:30 PM Pacific.
 
 [HUU Research GoogleDrive Folder](https://drive.google.com/drive/u/0/folders/1TuL5vfyCsaf5CeH9y7I24Ypm7lRwWcBY)
 
-[UX Research Templates for the HUU Team](https://drive.google.com/drive/u/0/folders/1QPWPy5f2FDY6Ca3Rt_TVAQTAJ_KumWiy)
+[UX Research Templates for the HUU Team](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Guides-&-Templates)
 
 [Research Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
 
