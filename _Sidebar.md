@@ -57,7 +57,7 @@
 - [Resources for learning, how-tos, guides, ebooks for new researchers](https://drive.google.com/drive/folders/1RSu8kwAT8hclJVInf7fWD-xPv0KdHFKA?usp=drive_link)
 - HUU Research Roadmap
 - HUU Research Output Overview
-- HUU Research Guides & Templates
+- [HUU Research Guides & Templates](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Guides-&-Templates)
 
 
 </details>
