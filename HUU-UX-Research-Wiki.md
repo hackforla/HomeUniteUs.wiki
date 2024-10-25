@@ -1,4 +1,4 @@
-### Welcome! 
+## Welcome! 
 
 The research team is currently collaborating with stakeholders to design a research roadmap. The process for designing this roadmap can be divided into the following steps:
 1. Researchers will compile stakeholder questions and research requests.
@@ -10,13 +10,13 @@ If you are a stakeholder (designers, PMs, engineers) looking to submit a researc
 
 If you have questions about how the research team can help you or would like to learn more about the research process, please review [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204).
 
-### HUU Research Meetings
+## HUU Research Meetings
 
 The research team currently meets on Wednesdays at 4:30 PM Pacific. 
 
 [HUU: Research Agenda and Meeting Minutes #823](https://github.com/hackforla/HomeUniteUs/issues/823)
 
-### Resources
+## Resources
 
 [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204)
 
