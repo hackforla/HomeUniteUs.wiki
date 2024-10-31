@@ -8,13 +8,18 @@ Bid- Action where Guest indicates they would like to stay at a specific Host's H
 ## C
 Case Manager - The case manager provides support for the Guest throughout the program.
 
+Chosen family model - See Kinship-match model.
+
 Co-Host - The secondary Host (example: spouse of the Host) who will also be housing the Guest.
 
 Co-Guest - The secondary Guest (example: spouse of the Guest) who will be sharing the home with the Guest and Host.
 
 Coordinator - The Coordinator maintains the overall Host Home program and serves as the main contact for Hosts.
 
-Couch-surfing - Moving from one temporary living arrangement to another without a secure or stable place to live
+Couch-surfing - Moving from one temporary living arrangement to another without a secure or stable place to live.
+## F
+Family and natural support approach - see Kinship-match model.
+
 ## G
 Guest- A homeless youth receiving support from a Case Manager and choosing a Host to live with for a temporary period of time.
 ## H
@@ -25,7 +30,7 @@ Host- The Host provides the Guest with space in their home. The Host can be a co
 Host Home- A youth homelessness intervention that houses youth in their own space in the home of a community member for a period between 1 month to 1 year. 
 ## K
 Kinship-match model - A Host Home model that works with youth to identify and offer resources to people within their existing support network (family, chosen family, friends, mentors, and others) who may be able to house them. This model rejects the assumption that youth without a stable place to
-live don’t know any people who might be willing to house them.
+live don’t know any people who might be willing to house them. This model is also sometimes called the "chosen family model" or the "family and natural supports approach."
 ## P
 PSY - Point Source Youth: The national stakeholder, produced the booklets and programs used by groups like SPY.
 ## R
