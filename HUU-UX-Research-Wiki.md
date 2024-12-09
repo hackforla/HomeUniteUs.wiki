@@ -14,6 +14,9 @@ If you have questions about how the research team can help you or would like to 
 * Research Overview by: [Participant Type](https://drive.google.com/drive/u/0/folders/1tX4KOmc7LmBwtngE7a5C9Y5hK2ZqYIvp)
 * Research Plan by Number: [All Research Plans](https://drive.google.com/drive/u/0/folders/1RqR7jm0ekXlfwzsphMU6y9eBvv-IETj8)
 
+## Research Plan by Number
+* [All Research Plans Sorted by Number](https://github.com/hackforla/HomeUniteUs/wiki/Research-Plan-by-Number)
+
 ## Resources
 
 [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204)
