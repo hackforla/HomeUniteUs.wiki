@@ -1,4 +1,6 @@
 ## Proposed Research Agenda
+* Research Year: 2024
+* Participant TYPE: Guests, Hosts, Coordinators 
 
 ## Research Roadmap
 
@@ -21,9 +23,9 @@ Users of the HUU platform have been divided into three broad groups: Guests, Hos
 
 ### Methods
 
-The research team does not currently have the resources to conduct user interviews or surveys with Guests, Hosts, or Coordinators. Secondary research is a time- and cost-effective way to collect data that can be used to address a research problem. Point Source Youth (PSY) and other HH initiatives have produced promotional videos and conference panels that feature each user type and provide insights into goals, needs, challenges, and attitudes of HH program participants. In addition, academics, government agencies, and non-profit organizations have produced reports on the topics of homeless youth and host home initiatives that provide relevant demographic and psychographic data.
+Point Source Youth (PSY) and other HH initiatives have produced promotional videos and conference panels that feature each user type and provide insights into goals, needs, challenges, and attitudes of HH program participants. In addition, academics, government agencies, and non-profit organizations have produced reports on the topics of homeless youth and host home initiatives that provide relevant demographic and psychographic data.
 
-Secondary research will provide us with preliminary data that can be used to create user personas. Personas are used as a model or summary of a general user type. User personas will ensure that all stakeholders share the same understanding of our users and can be used by stakeholders as a reference point as they design product features. 
+**Secondary research** will provide us with preliminary data that can be used to create user personas. Personas are used as a model or summary of a general user type. User personas will ensure that all stakeholders share the same understanding of our users and can be used by stakeholders as a reference point as they design product features. 
 
 ## Current Status
 
