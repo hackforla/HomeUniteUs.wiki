@@ -48,7 +48,7 @@
 
 ### [Research](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Wiki)
 <details>
-<summary>Important Links</summary>
+<summary>Important Research Links</summary>
 
 - [HUU Research Onboarding / Process / Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit?usp=drive_link)
 - [Figma Project Link](https://www.figma.com/files/project/42170605)
