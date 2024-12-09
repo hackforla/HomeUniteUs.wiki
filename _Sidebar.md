@@ -46,17 +46,16 @@
 </details>
 
 
-### Research
+### [Research](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Wiki)
 <details>
-<summary>Research Links</summary>
+<summary>Important Links</summary>
 
-- [HUU Research Wiki](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Wiki)
 - [HUU Research Onboarding / Process / Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit?usp=drive_link)
 - [Figma Project Link](https://www.figma.com/files/project/42170605)
 - [HUU Research Google Folder](https://drive.google.com/drive/folders/1TuL5vfyCsaf5CeH9y7I24Ypm7lRwWcBY?usp=drive_link)
 - [Resources for learning, how-tos, guides, ebooks for new researchers](https://drive.google.com/drive/folders/1RSu8kwAT8hclJVInf7fWD-xPv0KdHFKA?usp=drive_link)
 - HUU Research Roadmap
-- HUU Research Output Overview
+- [HUU Research Output Overview](https://github.com/hackforla/HomeUniteUs/wiki/Research-Output-Overview)
 - [HUU Research Guides & Templates](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Guides-&-Templates)
 
 
