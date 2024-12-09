@@ -10,22 +10,26 @@ If you are a stakeholder (designers, PMs, engineers) looking to submit a researc
 
 If you have questions about how the research team can help you or would like to learn more about the research process, please review [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204).
 
-## HUU Research Meetings
-
-The research team currently meets on Wednesdays at 4:30 PM Pacific. 
-
-[HUU: Research Agenda and Meeting Minutes #823](https://github.com/hackforla/HomeUniteUs/issues/823)
+## Research Output Overview
+* Research Overview by: [Participant Type](https://drive.google.com/drive/u/0/folders/1tX4KOmc7LmBwtngE7a5C9Y5hK2ZqYIvp)
+* Research Plan by Process: Current Research
+* Research Plan by Process: Future Research
+* Research Plan by Number: [All Research Plans](https://drive.google.com/drive/u/0/folders/1RqR7jm0ekXlfwzsphMU6y9eBvv-IETj8)
 
 ## Resources
 
 [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204)
 
-[HUU Research Figma File](https://www.figma.com/board/8mJIgLxnJRYnwiruGb4Nk9/HUU-Research?t=u7sxsGLKPDygxu9F-0)
-
 [HUU Research GoogleDrive Folder](https://drive.google.com/drive/u/0/folders/1TuL5vfyCsaf5CeH9y7I24Ypm7lRwWcBY)
+
+[HUU Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
+
+[HUU Research Figma File](https://www.figma.com/board/8mJIgLxnJRYnwiruGb4Nk9/HUU-Research?t=u7sxsGLKPDygxu9F-0)
 
 [UX Research Templates for the HUU Team](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Guides-&-Templates)
 
-[Research Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
+## HUU Research Meetings
 
+The research team currently meets on Wednesdays at 4:30 PM Pacific. 
 
+[HUU: Research Agenda and Meeting Minutes #823](https://github.com/hackforla/HomeUniteUs/issues/823)
