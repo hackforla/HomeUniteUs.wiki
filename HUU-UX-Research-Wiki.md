@@ -10,12 +10,10 @@ If you are a stakeholder (designers, PMs, engineers) looking to submit a researc
 
 If you have questions about how the research team can help you or would like to learn more about the research process, please review [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204).
 
-## [Research Output Overview](https://github.com/hackforla/HomeUniteUs/wiki/Research-Output-Overview)
-* Research Overview by: [Participant Type](https://drive.google.com/drive/u/0/folders/1tX4KOmc7LmBwtngE7a5C9Y5hK2ZqYIvp)
-* Research Plan by Number: [All Research Plans](https://drive.google.com/drive/u/0/folders/1RqR7jm0ekXlfwzsphMU6y9eBvv-IETj8)
-
-## Research Plan by Number
-* [All Research Plans Sorted by Number](https://github.com/hackforla/HomeUniteUs/wiki/Research-Plan-by-Number)
+## Research Output
+* [Research Output Overview](https://github.com/hackforla/HomeUniteUs/wiki/Research-Output-Overview)
+  * Research Overview by: [Participant Type](https://drive.google.com/drive/u/0/folders/1tX4KOmc7LmBwtngE7a5C9Y5hK2ZqYIvp)
+  * Research Plan by Number: [All Research Plans](https://github.com/hackforla/HomeUniteUs/wiki/Research-Plan-by-Number)
 
 ## Resources
 
@@ -25,7 +23,7 @@ If you have questions about how the research team can help you or would like to 
 
 [HUU Glossary](https://github.com/hackforla/HomeUniteUs/wiki/Glossary)
 
-[HUU Research Figma File](https://www.figma.com/board/8mJIgLxnJRYnwiruGb4Nk9/HUU-Research?t=u7sxsGLKPDygxu9F-0)
+[HUU Research Figjam File](https://www.figma.com/board/8mJIgLxnJRYnwiruGb4Nk9/HUU-Research?t=u7sxsGLKPDygxu9F-0)
 
 [UX Research Templates for the HUU Team](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Guides-&-Templates)
 
