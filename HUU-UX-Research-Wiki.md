@@ -12,8 +12,6 @@ If you have questions about how the research team can help you or would like to 
 
 ## [Research Output Overview](https://github.com/hackforla/HomeUniteUs/wiki/Research-Output-Overview)
 * Research Overview by: [Participant Type](https://drive.google.com/drive/u/0/folders/1tX4KOmc7LmBwtngE7a5C9Y5hK2ZqYIvp)
-* Research Plan by Process: Current Research
-* Research Plan by Process: Future Research
 * Research Plan by Number: [All Research Plans](https://drive.google.com/drive/u/0/folders/1RqR7jm0ekXlfwzsphMU6y9eBvv-IETj8)
 
 ## Resources
