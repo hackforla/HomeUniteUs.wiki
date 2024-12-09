@@ -10,7 +10,7 @@ If you are a stakeholder (designers, PMs, engineers) looking to submit a researc
 
 If you have questions about how the research team can help you or would like to learn more about the research process, please review [HUU Research Onboarding and Best Practices](https://docs.google.com/presentation/d/1rekzQdACwqo2e9QAJYjEqxmN4hJq55xGO-FZGbiE8sg/edit#slide=id.g30e05cf93d8_0_204).
 
-## Research Output Overview
+## [Research Output Overview](https://github.com/hackforla/HomeUniteUs/wiki/Research-Output-Overview)
 * Research Overview by: [Participant Type](https://drive.google.com/drive/u/0/folders/1tX4KOmc7LmBwtngE7a5C9Y5hK2ZqYIvp)
 * Research Plan by Process: Current Research
 * Research Plan by Process: Future Research
