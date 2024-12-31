@@ -14,4 +14,4 @@
 * All research Git issues excluding research plans
 
 Related Wiki Pages
-[Research Home page](https://github.com/hackforla/internship/wiki/Research)
+[Research Home page](https://github.com/hackforla/HomeUniteUs/wiki/HUU-UX-Research-Wiki)
