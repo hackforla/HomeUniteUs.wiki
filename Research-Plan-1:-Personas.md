@@ -28,6 +28,7 @@ Point Source Youth (PSY) and other HH initiatives have produced promotional vide
 **Secondary research** will provide us with preliminary data that can be used to create user personas. Personas are used as a model or summary of a general user type. User personas will ensure that all stakeholders share the same understanding of our users and can be used by stakeholders as a reference point as they design product features. 
 
 ## Current Status
+Secondary research has been conducted. Findings and recommendations from this research as well as user personas have been presented to the HUU team. 
 
 ## Outstanding Tasks
 
