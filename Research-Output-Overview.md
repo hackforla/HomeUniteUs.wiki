@@ -8,7 +8,7 @@
 * Future Research
 
 ## Research Plan by Number
-* Research Plans, sorted by number
+* [Research Plans, sorted by number](https://github.com/hackforla/HomeUniteUs/wiki/Research-Plan-by-Number)
 
 ## Issue Links
 * All research Git issues excluding research plans
