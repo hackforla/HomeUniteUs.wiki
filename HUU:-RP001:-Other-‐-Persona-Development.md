@@ -30,8 +30,11 @@ Point Source Youth (PSY) and other HH initiatives have produced promotional vide
 ## Current Status
 Secondary research has been conducted. Findings and recommendations from this research as well as user personas have been presented to the HUU team. 
 
+## All Issues
+Label: [RP:001](https://github.com/hackforla/HomeUniteUs/issues?q=is%3Aissue%20label%3A%22Research%3A%20RP001%22)
+
 ## Outstanding Tasks
-Create Action Items table.
+* Create Action Items table.
 
 ## Assets
 
