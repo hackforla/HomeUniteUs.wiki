@@ -37,7 +37,7 @@ Secondary research has been conducted. Findings and recommendations from this re
 ### Google Drive Folder
 Type Folder: [Guest](https://drive.google.com/drive/folders/1rx_e5qZYolfHDUUmnvNtZZ9pootIr8M_?usp=drive_link) | [Host](https://drive.google.com/drive/folders/1RefynveDoGDPrz0dBm58FOAyarwIgRjA?usp=drive_link) | [Coordinator](https://drive.google.com/drive/folders/1rErmf7nDaALJw6tTXCMCSox56_ww3GSh?usp=drive_link)
 
-Research Plan Folder: [RP001](https://drive.google.com/drive/folders/1vYqr8Au3urj4mvthHcjcv6pHJn-INglj?usp=drive_link)
+Research Plan Folder: [HUU: RP001: Other - Persona Development](https://drive.google.com/drive/folders/1vYqr8Au3urj4mvthHcjcv6pHJn-INglj?usp=drive_link)
 
 ### Research Plan
 [HUU: RP 001: Other - Persona Development Research Plan](https://docs.google.com/document/d/1euKEgsGn1JcBa9kVXn77ndlCXkNb4x9WWmCLE_H26Jg/edit?usp=drive_link)
