@@ -52,5 +52,5 @@ Research Plan Folder: [HUU: RP001: Other - Persona Development](https://drive.go
 ### Presentation of Findings
 [Google Slides Presentation](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/edit?usp=drive_link)
 
-### Action Items - Keys takeaways
+## Action Items - Keys takeaways
 - 
