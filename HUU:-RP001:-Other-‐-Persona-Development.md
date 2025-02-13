@@ -53,19 +53,23 @@ Research Plan Folder: [HUU: RP001: Other - Persona Development](https://drive.go
 [Google Slides Presentation](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/edit?usp=drive_link)
 
 ## Action Items - Keys takeaways
-- Kinship matching is out of scope
-- Youth under 18yr is out of scope
-- We focus only on stranger matching
-- A good match would mean:
-a. Youth prefer host with similar cultutral background
-b.
-c.
-- Open ended question are important to determine a good match
-- We have 4 current personas
-1. Persona 1 (add link to Slide, we need to make slide)
-2. Persona 2 (add link) roomate one is out of scope
-3. Persona 3 (add link)
-4. Persona 4 (add link)
-- We know very little about coordinator workflow and painpoints. Explore how important and what is our priority regarding when host home is not match for example
+We have 5 current personas:
+
+1. Persona 1 - [Guest Keeping Community Connections Persona](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=11)- Youth under the age of 18 are out of scope, persona still highlights other characteristics a Guest is looking for in a match
+2. Persona 2 [Guest Seeking a Relatable Roommate](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=11) - Ensuring roommate-like dynamic is out of scope, persona still highlights other characteristics a Guest is looking for in a match
+3. Persona 3 [The Coordinator](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=12)
+4. Persona 4 [The Sympathetic Stranger](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=13)
+5. Persona 5 [The Family Friend](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=13) - Kinship matching is out of scope
+
+ Finding  | Action Item |
+| ------------- | ------------- |
+| Kinship matching pairs Guests w/ family members, friends, known community members | Kinship matching is out of scope, focus on stranger matching  |
+| Some Host Homes accommodate youth under 18 years old  | Youth under 18 years old are out of scope  |
+| Youth look for certain backgrounds/characteristics in a good match | UXR to outline characteristics Guests look for in a good match; Open ended application questions are important to determine a good match and should not be optional |
+| We know very little about coordinator workflow and pain points | Explore workflows of coordinators, identify what aspects of the application and matching process take the most time as well as how coordinators manage matches and empty Host Homes |
+
+
+
+
 
  
