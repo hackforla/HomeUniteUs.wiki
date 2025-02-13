@@ -55,7 +55,7 @@ Research Plan Folder: [HUU: RP001: Other - Persona Development](https://drive.go
 ## Action Items - Keys takeaways
 We have 5 current personas:
 
-1. Persona 1 - [Guest Keeping Community Connections Persona](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=11)- Youth under the age of 18 are out of scope, persona still highlights other characteristics a Guest is looking for in a match
+1. Persona 1 - [Guest Keeping Community Connections](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=11)- Youth under the age of 18 are out of scope, persona still highlights other characteristics a Guest is looking for in a match
 2. Persona 2 [Guest Seeking a Relatable Roommate](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=11) - Ensuring roommate-like dynamic is out of scope, persona still highlights other characteristics a Guest is looking for in a match
 3. Persona 3 [The Coordinator](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=12)
 4. Persona 4 [The Sympathetic Stranger](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/preview?rm=minimal&slide=13)
