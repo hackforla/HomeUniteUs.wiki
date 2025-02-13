@@ -53,4 +53,19 @@ Research Plan Folder: [HUU: RP001: Other - Persona Development](https://drive.go
 [Google Slides Presentation](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/edit?usp=drive_link)
 
 ## Action Items - Keys takeaways
-- 
+- Kinship matching is out of scope
+- Youth under 18yr is out of scope
+- We focus only on stranger matching
+- A good match would mean:
+a. Youth prefer host with similar cultutral background
+b.
+c.
+- Open ended question are important to determine a good match
+- We have 4 current personas
+1. Persona 1 (add link to Slide, we need to make slide)
+2. Persona 2 (add link) roomate one is out of scope
+3. Persona 3 (add link)
+4. Persona 4 (add link)
+- We know very little about coordinator workflow and painpoints. Explore how important and what is our priority regarding when host home is not match for example
+
+ 
