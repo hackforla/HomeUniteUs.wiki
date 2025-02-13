@@ -34,7 +34,7 @@ Secondary research has been conducted. Findings and recommendations from this re
 Label: [RP:001](https://github.com/hackforla/HomeUniteUs/issues?q=is%3Aissue%20label%3A%22Research%3A%20RP001%22)
 
 ## Outstanding Tasks
-* Create Action Items table.
+* Create list of guest preferences for matching. Review secondary research for characteristics guests seek in hosts (e.g. dietary accommodations, religious practices).
 
 ## Assets
 
