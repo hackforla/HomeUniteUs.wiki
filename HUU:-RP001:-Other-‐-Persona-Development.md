@@ -50,7 +50,7 @@ Research Plan Folder: [HUU: RP001: Other - Persona Development](https://drive.go
 [HUU Research Figjam](https://www.figma.com/board/8mJIgLxnJRYnwiruGb4Nk9/HUU-Research?node-id=0-1&node-type=canvas&t=u6EAl9V4o7j5YCoe-0)
 
 ### Presentation of Findings
-[Google Slides Presentation](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/edit?usp=drive_link)
+[HUU: RP001: Other-Persona Development Presentation](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/edit?usp=drive_link)
 
 ## Action Items - Keys takeaways
 We have 5 current personas:
