@@ -67,7 +67,7 @@ We have 5 current personas:
 | ------------- | ------------- |
 | Kinship matching pairs Guests w/ family members, friends, known community members | Kinship matching is out of scope, focus on stranger matching |
 | Some Host Homes accommodate youth under 18 years old  | Youth under 18 years old are out of scope |
-| Youth look for certain backgrounds/characteristics in a good match (https://docs.google.com/document/d/1x2sm6w22mkzu29bNSkwIvSSEA2VFy4ug3wcyovPUF4o/edit?tab=t.0) | UXR to outline characteristics Guests look for in a good match; Open ended application questions are important to determine a good match and should not be optional |
+| [Youth look for certain backgrounds/characteristics in a good match](https://docs.google.com/document/d/1x2sm6w22mkzu29bNSkwIvSSEA2VFy4ug3wcyovPUF4o/edit?tab=t.0) | UXR to outline characteristics Guests look for in a good match; Open ended application questions are important to determine a good match and should not be optional |
 | Some Hosts request "breaks" after a Guest leaves, making their Homes unavailable  | Allow Hosts to update their availability in dashboard|
 | We know very little about coordinator workflow and pain points | Explore workflows of coordinators, identify what aspects of the application and matching process take the most time as well as how coordinators manage matches and empty Host Homes |
 
