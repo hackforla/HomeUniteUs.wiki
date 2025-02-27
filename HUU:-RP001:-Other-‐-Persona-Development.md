@@ -51,6 +51,7 @@ Research Plan Folder: [HUU: RP001: Other - Persona Development](https://drive.go
 
 ### Presentation of Findings
 [HUU: RP001: Other-Persona Development Presentation](https://docs.google.com/presentation/d/1lHwVNloMgo5Bk7Ftt-1Do0Mh8ODnj2_hMmMTmP5U8X8/edit?usp=drive_link)
+
 [HUU: RP001: Other-Persona Development- Successful Matching Attributes](https://docs.google.com/document/d/1x2sm6w22mkzu29bNSkwIvSSEA2VFy4ug3wcyovPUF4o/edit?tab=t.0)
 
 ## Action Items - Keys takeaways
